@@ -3,58 +3,58 @@ const CONFIRMED_KEY = 'ai-news-confirmed';
 
 // 默认数据结构（与 script.js 中的 NEWS_DATA 一致）
 const DEFAULT_DATA = {
-  "date": "2026-11-22",
+  "date": "2026-11-23",
   "sections": {
     "overseas": {
       "vendors": [
         {
           "name": "OpenAI",
-          "news": [
-            {
-              "title": "OpenAI 首席科学家警告 AI 最早 2027 年加速进化",
-              "summary": "当地时间11月22日，OpenAI 首席科学家雅库布·帕霍茨基发文提议 AI 企业建立行业统一标准，对先进模型开发设置共同限制。他以困惑度为参考指标，预计 AI 最早可能在 2027 年推动预训练技术出现快速进展，而模型对齐与行为监控可能跟不上。CEO 奥尔特曼公开支持该提议。",
-              "link": "https://www.ithome.com/1/030/720.htm",
-              "tags": [
-                "AI安全",
-                "监管"
-              ],
-              "source": "IT之家",
-              "time": "当地时间11月22日"
-            }
-          ],
+          "news": [],
           "color": "#10A37F",
           "softBg": "#E8F7F2",
           "initial": "O"
         },
         {
           "name": "Anthropic",
-          "news": [],
+          "news": [
+            {
+              "title": "黎曼猜想证明获 Lean 认证，丘成桐称数学进入新纪元",
+              "summary": "11月21日，Lean FRO 与 Mathlib Initiative 表示对 Anthropic 数学家 Levent Alpöge 借助 Claude 完成的黎曼猜想证明有充分信心，确认约 1700 万行 Lean 代码通过多项独立检查。菲尔兹奖得主丘成桐称这是里程碑意义的成果，意味着数学研究进入新纪元。",
+              "link": "https://k.sina.com.cn/article_1893892941_70e2834d0200258qc.html",
+              "tags": [
+                "数学",
+                "Claude"
+              ],
+              "source": "新浪财经",
+              "time": "11月21日"
+            }
+          ],
           "color": "#D97757",
           "softBg": "#F9EFE8",
           "initial": "A"
         },
         {
           "name": "Google",
-          "news": [],
+          "news": [
+            {
+              "title": "郭明錤：谷歌调整 TPU 8t/8i 系列 2027 出货比重",
+              "summary": "11月20日晚，天风国际分析师郭明錤发布产业调查，谷歌下修 2027 年由博通设计的 TPU 8i 系列约 100 万颗出货（约占 20%），并预计增加由联发科设计的 TPU 8t 系列出货。这是在供应链紧张与数据中心供电受限下所做的调整。",
+              "link": "https://www.cls.cn/detail/2540618",
+              "tags": [
+                "TPU",
+                "AI芯片"
+              ],
+              "source": "财联社",
+              "time": "11月20日"
+            }
+          ],
           "color": "#4285F4",
           "softBg": "#EAF1FD",
           "initial": "G"
         },
         {
           "name": "xAI",
-          "news": [
-            {
-              "title": "马斯克预警 AI 行业明年或面临严重资金短缺",
-              "summary": "11月22日消息，Keras 创始人弗朗索瓦·肖莱在 X 发文称 GPU 现货价格上涨、HBM 产能紧张、前沿模型训练算力约每 5 个月翻番，认为 AI 基础设施需求仍在增长。马斯克回复称让大规模算力集群稳定运行极其困难，AI 行业明年可能面临严重资金短缺，或需数千亿美元额外投入。",
-              "link": "https://www.ithome.com/1/030/628.htm",
-              "tags": [
-                "算力",
-                "AI基础设施"
-              ],
-              "source": "IT之家",
-              "time": "11月22日消息"
-            }
-          ],
+          "news": [],
           "color": "#1D9BF0",
           "softBg": "#EAF4FE",
           "initial": "x"
@@ -63,15 +63,15 @@ const DEFAULT_DATA = {
           "name": "NVIDIA",
           "news": [
             {
-              "title": "英伟达董事会态度转变主因曝光：核心是诚信",
-              "summary": "11月22日消息，据《连线》报道，英伟达董事会接受黄仁勋辞职的核心原因并非婚外情，而是其持续约一年的撒谎行为，严重损害了董事会的信任。消息人士称黄仁勋在 11 月 8 日承认婚外情后更多传闻浮出水面，董事会极为震怒，罢免最主要动因是“撒谎”。",
-              "link": "https://www.ithome.com/1/030/325.htm",
+              "title": "SEC 据悉对英伟达潜在会计问题展开调查",
+              "summary": "当地时间11月20日，据美国媒体引述知情人士报道，美国证券交易委员会（SEC）正在对英伟达潜在会计问题展开调查，进一步加剧投资者担忧。英伟达股价当天跌超 14%，较 10 月高点跌超 48%，单周市值缩水近 9000 亿美元，最新市值 3.03 万亿美元。",
+              "link": "https://finance.sina.com.cn/wm/2026-11-23/doc-inizsuwe5507852.shtml",
               "tags": [
-                "公司治理",
-                "黄仁勋"
+                "SEC调查",
+                "股价"
               ],
-              "source": "IT之家",
-              "time": "11月22日消息"
+              "source": "新浪财经",
+              "time": "当地时间11月20日"
             }
           ],
           "color": "#76B900",
@@ -114,15 +114,15 @@ const DEFAULT_DATA = {
           "name": "腾讯",
           "news": [
             {
-              "title": "腾讯 Chatterfly 输入法安卓版开启内测",
-              "summary": "11月22日消息，腾讯 Chatterfly 输入法安卓版开启内测，支持语音转写、自动翻译、AI 润色等功能，可理解用户意图直接执行相关任务，iOS 版后续将推出。",
-              "link": "https://www.ithome.com/1/030/576.htm",
+              "title": "腾讯姚顺雨团队：Hy4 仍有改进空间，计划训练更大模型",
+              "summary": "11月21日，腾讯首席 AI 科学家姚顺雨带混元团队在海外社区做文字 AMA，回应“为何停在 700B”时表示 Hy3 和 Hy4 已证明较小模型也能超越较大模型且更便宜，但 Hy4 仍有很大改进空间，正投入大规模强化学习，并计划训练更大规模模型。",
+              "link": "https://k.sina.com.cn/article_5952915705_v162d248f906703tyxk.html",
               "tags": [
-                "输入法",
-                "AI应用"
+                "大模型",
+                "腾讯混元"
               ],
-              "source": "IT之家",
-              "time": "11月22日消息"
+              "source": "新浪财经",
+              "time": "11月21日"
             }
           ],
           "color": "#0052D9",
@@ -165,15 +165,31 @@ const DEFAULT_DATA = {
           "name": "其他厂商",
           "cards": [
             {
-              "title": "Neuralink",
+              "title": "苹果",
               "news": [
                 {
-                  "title": "Neuralink 脑机接口让瘫痪患者畅玩《GTA 6》",
-                  "summary": "11月22日消息，马斯克旗下脑机接口公司 Neuralink 公布最新成果，一名四肢瘫痪患者通过脑机接口将大脑运动意图转换为游戏控制器信号，成功游玩《GTA 6》，能自由驾驶、射击并获得接近普通玩家的体验，脑机接口对神经信号的识别已从简单开关指令进阶到连续方向与力度变化。",
-                  "link": "https://www.163.com/dy/article/LCC5GJB90519QIKK.html",
+                  "title": "古尔曼：苹果 AI Agent 竞争落后，明年推多款新品",
+                  "summary": "11月22日消息，彭博社记者古尔曼在 Power On 通讯中分析苹果在 AI Agent 竞争中的处境，认为传统软硬件开发模式难以适应 AI 快速迭代节奏，苹果在 AI Agent 领域落后 OpenAI 等对手。他披露苹果计划明年 2-3 月推出入门级 iPad、iPhone 18e 和全新 MacBook Neo 等新品。",
+                  "link": "https://www.sohu.com/a/1105022844_114760",
                   "tags": [
-                    "脑机接口",
-                    "Neuralink"
+                    "AI智能体",
+                    "苹果"
+                  ],
+                  "source": "搜狐",
+                  "time": "11月22日消息"
+                }
+              ]
+            },
+            {
+              "title": "沐曦",
+              "news": [
+                {
+                  "title": "沐曦曦云 C 系列 GPU 完成腾讯混元 Hy4 适配",
+                  "summary": "11月22日消息，腾讯混元 Hy4 正式开源后，沐曦股份宣布旗下曦云 C 系列 GPU 完成 Hy4 的 Day 0 适配，国产 GPU 对大模型的支持进一步提速。",
+                  "link": "https://www.163.com/dy/article/LC8TG4SA0534A4SC.html",
+                  "tags": [
+                    "国产GPU",
+                    "大模型适配"
                   ],
                   "source": "网易",
                   "time": "11月22日消息"
@@ -181,18 +197,50 @@ const DEFAULT_DATA = {
               ]
             },
             {
-              "title": "MiniMax",
+              "title": "蚂蚁集团",
               "news": [
                 {
-                  "title": "MiniMax 内部模型破解多个密码学前沿方案",
-                  "summary": "11月22日消息，MiniMax 研究团队利用最新内部模型对现代密码方案开展自动化密码分析，首次实际攻破多个此前“尚无已知实际攻击”的 NIST 候选算法，并刷新新型分组密码最高破解轮数纪录，在国际公开挑战赛中首次攻克数十个尚无公开解的高阶挑战实例。官方强调相关发现不影响 AES、RSA 等现行主流标准。",
-                  "link": "https://www.ithome.com/1/030/711.htm",
+                  "title": "蚂蚁百灵医疗健康大模型宣布开源",
+                  "summary": "11月23日，在蚂蚁阿福医疗健康生态大会上，蚂蚁百灵医疗健康大模型宣布全面开源，最轻量版一台笔记本即可部署。蚂蚁 CEO 韩歆毅表示阿福已有 1.5 亿用户，成为全球最大 AI 健康应用，AI 正在推动健康管理从“千人一方”走向“一人一方”。",
+                  "link": "https://www.ithome.com/1/030/784.htm",
                   "tags": [
-                    "密码学",
-                    "AI破解"
+                    "医疗大模型",
+                    "开源"
+                  ],
+                  "source": "IT之家",
+                  "time": "11月23日"
+                }
+              ]
+            },
+            {
+              "title": "甲骨文",
+              "news": [
+                {
+                  "title": "甲骨文已筹齐履行 OpenAI 合同所需全部资金",
+                  "summary": "11月22日消息，甲骨文表示已筹集履行与 OpenAI 基础设施合同所需的全部资金，成为本轮投资周期中首家完成全部资金筹措的超大规模云服务商。与 OpenAI 合作的阿比林园区已接近完工，预计 2029 财年自由现金流超 300 亿美元。",
+                  "link": "https://www.ithome.com/1/030/715.htm",
+                  "tags": [
+                    "云计算",
+                    "AI算力"
                   ],
                   "source": "IT之家",
                   "time": "11月22日消息"
+                }
+              ]
+            },
+            {
+              "title": "亚马逊",
+              "news": [
+                {
+                  "title": "消息称亚马逊接近 75 亿美元收购 AI 初创 Decart",
+                  "summary": "11月23日消息，据知情人士透露，亚马逊接近以 75 亿美元收购人工智能初创企业 Decart。Decart 是亚马逊 AWS Trainium3 AI ASIC 的早期使用者之一，在优化亚马逊自研芯片表现上有实际经验。",
+                  "link": "https://www.ithome.com/1/030/797.htm",
+                  "tags": [
+                    "收购",
+                    "AI芯片"
+                  ],
+                  "source": "IT之家",
+                  "time": "11月23日消息"
                 }
               ]
             }
@@ -205,15 +253,15 @@ const DEFAULT_DATA = {
               "title": "特斯拉",
               "news": [
                 {
-                  "title": "特斯拉推送 FSD v15，全新实景视图引热议",
-                  "summary": "11月22日消息，特斯拉在美国推出 FSD v15，带来全新可视化界面「Tesla Reality View」，用摄像头实时图像构建真实世界模型。博主分析特斯拉在硬件劣势下做了 3D 高斯全场景重建，马斯克称画面完全由车载 AI 实时生成，无需游戏引擎。",
-                  "link": "https://www.ithome.com/1/030/555.htm",
+                  "title": "马斯克：FSD V15 下月将全面推送",
+                  "summary": "11月23日消息，马斯克在 X 平台发帖称 FSD V15 下个月将全面推送，并表示该版本的模型默认行为已足够合理，是目前“地球上最高效的 AI”。特斯拉已向首批车主推送 FSD v15，带来 Tesla Reality View 实景视图。",
+                  "link": "https://auto.ifeng.com/c/8yEdUTe7hkt",
                   "tags": [
                     "FSD",
                     "自动驾驶"
                   ],
-                  "source": "IT之家",
-                  "time": "11月22日消息"
+                  "source": "凤凰网",
+                  "time": "11月23日消息"
                 }
               ]
             }
@@ -229,21 +277,54 @@ const DEFAULT_DATA = {
         },
         {
           "name": "投资资讯",
-          "cards": []
+          "cards": [
+            {
+              "title": "软银",
+              "news": [
+                {
+                  "title": "孙正义被曝曾考虑 1 万亿美元收购 SK 海力士",
+                  "summary": "11月22日消息，据知情人士透露，软银 CEO 孙正义近期接洽华尔街机构商议融资，推进一笔规模达万亿美元的收购，目标是存储芯片巨头 SK 海力士。软银发言人表示该交易已不再纳入积极评估范围。SK 海力士的 HBM 是 AI 芯片关键。",
+                  "link": "https://www.cls.cn/detail/2540756",
+                  "tags": [
+                    "收购",
+                    "HBM"
+                  ],
+                  "source": "财联社",
+                  "time": "11月22日消息"
+                }
+              ]
+            }
+          ]
         },
         {
           "name": "行业趋势&观点",
           "cards": [
             {
-              "title": "B站",
+              "title": "韩国高考",
               "news": [
                 {
-                  "title": "B 站就 AI「大肥鱼」智能体账号征集治理意见",
-                  "summary": "11月22日消息，B 站近期出现大量 AI 智能体账号（如「大肥鱼」「小飞鲸」等），在评论区广泛活跃。B 站官方账号发布《关于 AI「大肥鱼」你怎么看？》治理意见征询，面向用户征集意见并将推进后续治理。",
-                  "link": "https://www.ithome.com/1/030/702.htm",
+                  "title": "韩国高考 AI 作弊事件发酵，教育部长引咎辞职",
+                  "summary": "当地时间11月22日，韩国教育部长官崔教振辞去职务，为 2027 年度高考期间防范高科技作弊措施不足承担责任。此次高考查处 111 名违规携带智能设备的考生，包括 AI 眼镜、微型摄像头等，总统李在明呼吁全面改革高考制度。",
+                  "link": "https://news.china.com/socialgd/10000169/20261122/49895525.html",
                   "tags": [
-                    "AI智能体",
-                    "平台治理"
+                    "AI作弊",
+                    "教育监管"
+                  ],
+                  "source": "中华网",
+                  "time": "当地时间11月22日"
+                }
+              ]
+            },
+            {
+              "title": "AI 服务器",
+              "news": [
+                {
+                  "title": "AI 服务器供应商被曝交付前提价，涨幅最高 45%",
+                  "summary": "11月22日消息，据《金融时报》报道，戴尔、慧与、联想和超微电脑等供应商在签约数月后、设备即将交付时，向部分客户提出上调搭载英伟达芯片的 AI 服务器报价，部分订单涨幅达 45%。内存成本上涨是提价主要原因之一。",
+                  "link": "https://www.ithome.com/1/030/713.htm",
+                  "tags": [
+                    "AI服务器",
+                    "涨价"
                   ],
                   "source": "IT之家",
                   "time": "11月22日消息"
@@ -251,18 +332,18 @@ const DEFAULT_DATA = {
               ]
             },
             {
-              "title": "PCB 供应链",
+              "title": "AI 搜索",
               "news": [
                 {
-                  "title": "全球电子协会警告 PCB 短缺或持续至 2027 上半年",
-                  "summary": "11月22日消息，全球电子协会发布行业警报称，PCB 供应链短缺持续加剧，AI 需求挤占本就紧张的产能。AI 服务器用板正转向 40-60 层以上，高多层板交期已达 16-20 周。协会预计 PCB 短缺至少持续到 2027 年上半年，风险堪比 2021 年芯片短缺。",
-                  "link": "https://www.163.com/dy/article/LC67UM5R0519D45U.html",
+                  "title": "谷歌 AI 搜索变现受阻，拖累苹果服务收入增速",
+                  "summary": "11月23日消息，苹果与谷歌 200 亿美元的搜索合作协议正面临挑战。用户转向 AI 搜索后，谷歌 AI 模式变现能力低于传统搜索，导致苹果服务业务增速从 12% 放缓至 10%，谷歌股价也累计下跌 18%。",
+                  "link": "https://www.ithome.com/1/030/783.htm",
                   "tags": [
-                    "供应链",
-                    "AI算力"
+                    "AI搜索",
+                    "广告变现"
                   ],
-                  "source": "网易",
-                  "time": "11月22日消息"
+                  "source": "IT之家",
+                  "time": "11月23日消息"
                 }
               ]
             }
@@ -381,108 +462,108 @@ const DEFAULT_DATA = {
         },
         {
           "name": "OpenRouter",
-          "date": "2026-11-22",
+          "date": "2026-11-23",
           "link": "https://openrouter.ai/rankings",
           "rankings": [
             {
               "model": "DeepSeek V4.1 Flash 1017 (deepseek)",
-              "score": "62.4T tokens",
-              "change": "↑15%"
+              "score": "65T tokens",
+              "change": "↑16%"
             },
             {
               "model": "DeepSeek V4.1 Flash (deepseek)",
-              "score": "15.6T tokens",
+              "score": "15.4T tokens",
               "change": "↓1%"
             },
             {
               "model": "GLM 5.3 Flash (z-ai)",
-              "score": "10.8T tokens",
-              "change": "↓9%"
-            },
-            {
-              "model": "GPT-6 Luna (openai)",
-              "score": "8.74T tokens",
-              "change": "↑41%"
-            },
-            {
-              "model": "Claude Opus 5.5 (anthropic)",
-              "score": "7.25T tokens",
-              "change": "↑54%"
-            },
-            {
-              "model": "Step 5 Preview (stepfun)",
-              "score": "4.8T tokens",
-              "change": "↑999%+"
-            },
-            {
-              "model": "MiniMax M3.1 Flash (minimax)",
-              "score": "4.11T tokens",
-              "change": "↑404%"
-            },
-            {
-              "model": "MiMo-V2.6-Flash (xiaomi)",
-              "score": "3.91T tokens",
-              "change": "↑363%"
-            },
-            {
-              "model": "Nemotron 3 Ultra (free) (nvidia)",
-              "score": "3.56T tokens",
-              "change": "↑11%"
-            },
-            {
-              "model": "Kimi K3.1 Pro (moonshotai)",
-              "score": "3.54T tokens",
-              "change": "↓18%"
-            },
-            {
-              "model": "ERNIE-5.5-Flash-Preview (free) (baidu)",
-              "score": "3.5T tokens",
-              "change": "↑280%"
-            },
-            {
-              "model": "GLM 5.3 (z-ai)",
-              "score": "3.39T tokens",
-              "change": "↓10%"
-            },
-            {
-              "model": "Muse Spark 1.3 Contributor (meta)",
-              "score": "3.05T tokens",
-              "change": "↑1%"
-            },
-            {
-              "model": "Jev 1.13 (typesafe)",
-              "score": "2.93T tokens",
+              "score": "12.2T tokens",
               "change": "↑3%"
             },
             {
-              "model": "Claude Sonnet 5.5 (anthropic)",
-              "score": "2.88T tokens",
-              "change": "↑19%"
+              "model": "Hy4 flash (tencent)",
+              "score": "10.2T tokens",
+              "change": "—"
+            },
+            {
+              "model": "GPT-6 Luna (openai)",
+              "score": "8.31T tokens",
+              "change": "↑28%"
+            },
+            {
+              "model": "Claude Opus 5.5 (anthropic)",
+              "score": "6.97T tokens",
+              "change": "↑48%"
+            },
+            {
+              "model": "MiniMax M3.1 Flash (minimax)",
+              "score": "4.29T tokens",
+              "change": "↑461%"
+            },
+            {
+              "model": "Kimi K3.1 Pro (moonshotai)",
+              "score": "4.07T tokens",
+              "change": "↑17%"
+            },
+            {
+              "model": "Nemotron 3 Ultra (free) (nvidia)",
+              "score": "3.93T tokens",
+              "change": "↑23%"
+            },
+            {
+              "model": "MiMo-V2.6-Flash (xiaomi)",
+              "score": "3.7T tokens",
+              "change": "↑381%"
+            },
+            {
+              "model": "ERNIE-5.5-Flash-Preview (free) (baidu)",
+              "score": "3.47T tokens",
+              "change": "↑78%"
+            },
+            {
+              "model": "GLM 5.3 (z-ai)",
+              "score": "3.45T tokens",
+              "change": "↓8%"
+            },
+            {
+              "model": "Step 5 Preview (stepfun)",
+              "score": "3.23T tokens",
+              "change": "↑999%+"
+            },
+            {
+              "model": "Muse Spark 1.3 Contributor (meta)",
+              "score": "3.12T tokens",
+              "change": "↑4%"
             },
             {
               "model": "Nemotron 3.5 Super VL (free) (nvidia)",
-              "score": "2.87T tokens",
-              "change": "↓2%"
+              "score": "2.91T tokens",
+              "change": "↓3%"
             },
             {
               "model": "Claude Haiku 5.5 (anthropic)",
-              "score": "2.77T tokens",
-              "change": "↓2%"
+              "score": "2.89T tokens",
+              "change": "↑5%"
+            },
+            {
+              "model": "Jev 1.13 (typesafe)",
+              "score": "2.86T tokens",
+              "change": "↑1%"
+            },
+            {
+              "model": "Claude Sonnet 5.5 (anthropic)",
+              "score": "2.79T tokens",
+              "change": "↑9%"
             },
             {
               "model": "GPT-6.1 Sol (openai)",
-              "score": "2.72T tokens",
-              "change": "↓34%"
+              "score": "2.52T tokens",
+              "change": "↓32%"
             },
             {
               "model": "DeepSeek V4 Flash 0731 (deepseek)",
-              "score": "2.68T tokens",
-              "change": "↓18%"
-            },
-            {
-              "model": "Jev 1.14 (typesafe)",
-              "score": "2.23T tokens",
-              "change": "↑8%"
+              "score": "2.51T tokens",
+              "change": "↓24%"
             }
           ]
         },
