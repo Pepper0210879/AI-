@@ -3,70 +3,59 @@ const CONFIRMED_KEY = 'ai-news-confirmed';
 
 // 默认数据结构（与 script.js 中的 NEWS_DATA 一致）
 const DEFAULT_DATA = {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "sections": {
     "overseas": {
       "vendors": [
         {
           "name": "OpenAI",
-          "news": [
-            {
-              "title": "奥特曼称密码学是重大国家安全议题",
-              "summary": "当地时间12月6日，OpenAI首席执行官萨姆·奥特曼在播客中表示，密码学是「重大国家安全议题」，美国政府有权对相关领域制定规则、监督领先AI企业的密码学研究工作。他淡化当前AI对加密安全的紧迫威胁，称目前不了解迫在眉睫的危机，但预计未来更多AI模型将具备强大数学能力并可能发现现有密码系统的重大漏洞。",
-              "link": "https://t.cj.sina.com.cn/articles/view/1826017320/6cd6d02804002091l",
-              "tags": [
-                "密码学",
-                "国家安全"
-              ],
-              "source": "新浪财经",
-              "time": "当地时间12月6日"
-            },
-            {
-              "title": "OpenAI将开首家快闪店推广AI助手Dots",
-              "summary": "12月8日消息，OpenAI宣布将于12月17日在韩国开设首家快闪店，为期四天，展示其内置在ChatGPT中的AI助手Dots。参观者可体验该智能体处理日常事务，如规划健身计划、搜寻培养新爱好所需的器材。Dots能调取用户在ChatGPT中的记忆与偏好持续处理任务，已和Musinsa、G-Market等八家本土企业合作接入服务。",
-              "link": "http://finance.sina.com.cn/stock/estate/integration/2026-12-07/doc-inkchqrp7068381.shtml",
-              "tags": [
-                "AI助手",
-                "Dots"
-              ],
-              "source": "新浪财经",
-              "time": "12月8日"
-            }
-          ]
+          "news": []
         },
         {
           "name": "Anthropic",
           "news": [
             {
-              "title": "Claude多模型错误率上升，Anthropic正在调查",
-              "summary": "12月7日，Anthropic状态页面显示Claude多个模型出现错误率上升，官方已启动调查。此次事件影响Claude网页端、Claude API、Claude Code及Claude Cowork等服务，Claude Console、Claude for Government及云平台上的Claude服务运行正常。",
-              "link": "https://finance.sina.cn/stock/estate/2026-12-07/detail-inkchzes3399683.d.html",
+              "title": "Anthropic禁止用户用Claude破解加密技术",
+              "summary": "12月9日，Anthropic在官网宣布，鉴于先进AI模型的数学能力加速提升，正式更新使用政策，即日起禁止用户利用Claude开发新的或改进现有的密码破解方法，以及求解广泛使用的密码技术赖以保障安全的数学问题。相关限制涵盖现行标准加密算法、后量子加密算法及安全通信协议，新防护措施已在Claude Opus 5.5、Fable 5.2和Mythos 5.2模型上线。",
+              "link": "https://news.china.com/socialgd/10000169/20261209/50018339.html",
               "tags": [
-                "故障",
-                "Claude"
+                "密码学",
+                "使用政策"
               ],
-              "source": "新浪财经",
-              "time": "12月7日"
+              "source": "中华网",
+              "time": "12月9日"
             }
           ]
         },
         {
           "name": "Google",
-          "news": []
+          "news": [
+            {
+              "title": "谷歌发布Nano Banana 3，支持独立图层编辑",
+              "summary": "12月9日，谷歌发布新一代图像生成模型Nano Banana 3，支持将图片拆解为背景、物体、文字等独立图层并自动补全被遮挡画面，还支持透明背景输出、可编辑SVG矢量图形和8K高清生成。相比上一代，其4K图片渲染时间缩短约30%。模型将陆续登陆Gemini、Google Flow等产品，API生成1K图片单价与上代持平为0.034美元。",
+              "link": "http://finance.sina.com.cn/tech/digi/2026-12-09/doc-inkcnset2759899.shtml",
+              "tags": [
+                "图像生成",
+                "图层编辑"
+              ],
+              "source": "新浪科技",
+              "time": "12月9日"
+            }
+          ]
         },
         {
           "name": "xAI",
           "news": [
             {
-              "title": "特斯拉与SpaceX宣布终止潜在合并谈判",
-              "summary": "当地时间12月7日，特斯拉与SpaceX宣布终止潜在合并谈判，马斯克旗下两家核心企业的合并计划就此搁浅。双方未能就包括估值在内的交易条款达成一致，若交易完成原本有望成为史上规模最大的企业合并案。受此消息影响，特斯拉盘前股价下跌近8%。",
-              "link": "https://news.cnr.cn/sq/20261208/t20261208_527896851.shtml",
+              "title": "纽约时报起诉SpaceXSI，指控Grok盗用文章训练",
+              "summary": "12月8日消息，据路透社报道，《纽约时报》在旧金山联邦法院对马斯克旗下SpaceXSI提起诉讼，指控其未经许可滥用该新闻机构数百万篇文章来训练AI聊天机器人Grok，索赔数十亿美元，并指控其将网站流量引流至Grok。这是首家美国新闻媒体针对SpaceXSI AI训练问题提起的诉讼。",
+              "link": "https://www.tmtpost.com/agent/ai-article/24286",
               "tags": [
-                "合并谈判",
-                "SpaceX"
+                "版权诉讼",
+                "Grok"
               ],
-              "source": "央广网",
-              "time": "当地时间12月7日"
+              "source": "钛媒体",
+              "time": "12月8日"
             }
           ]
         },
@@ -74,26 +63,26 @@ const DEFAULT_DATA = {
           "name": "NVIDIA",
           "news": [
             {
-              "title": "英伟达GPU出现安全漏洞，数据中心遭黑客入侵",
-              "summary": "当地时间12月6日，韩国头部云服务商NHN Cloud披露一起重大安全入侵事件：外部攻击者借助英伟达GPU驱动程序的安全漏洞侵入其光州数据中心内部基础设施，被攻陷的虚拟机监控程序下部分客户实例存在对外通信行为。NHN Cloud称截至目前尚未确认发生个人信息泄露。",
-              "link": "https://www.stcn.com/article/detail/4369990.html",
+              "title": "英伟达股东就黄仁勋复职起诉董事会",
+              "summary": "12月8日消息，据彭博社报道，英伟达投资者罗布·詹尼斯在特拉华州衡平法院起诉公司董事会，指控董事们违反受托责任，在黄仁勋辞职仅11天后便恢复其CEO职务，且当时针对他的独立调查尚未完成。诉状称董事会屈服于特朗普的压力，11名董事中至少一半缺乏对黄仁勋的充分独立性。",
+              "link": "https://m.21jingji.com/timeline/a57210f02dbfabcbd240f314f261d819.html",
               "tags": [
-                "GPU漏洞",
-                "安全"
+                "治理",
+                "股东诉讼"
               ],
-              "source": "证券时报",
-              "time": "当地时间12月6日"
+              "source": "21财经",
+              "time": "12月8日"
             },
             {
-              "title": "英伟达微软OpenAI组建智能体互通联盟",
-              "summary": "12月7日消息，英伟达、微软、OpenAI与Notion宣布组建联盟，推动不同AI智能体之间的数据与上下文信息互通，降低技术落地和管理难度。联盟承诺扩大对现有及新增标准的支持，让数据与上下文能在不同智能体之间共享，并邀请更多机构加入。",
-              "link": "https://www.yicai.com/brief/103472444.html",
+              "title": "花旗下调英伟达目标价至190美元，治理隐忧盖过基本面",
+              "summary": "12月8日消息，花旗发布英伟达研究报告《治理暂时压倒基本面》，将目标价从240美元下调至190美元，维持买入评级。触发点是申报延迟，英伟达独立董事会调查发现高管利益冲突披露、治理监督与上报程序存在重大缺陷，公司因此推迟10-Q申报，调查涉及CEO黄仁勋与Megaspeed International前高管的关系。",
+              "link": "https://www.guruhk.com/live/2797413",
               "tags": [
-                "智能体",
-                "互通联盟"
+                "目标价",
+                "治理"
               ],
-              "source": "第一财经",
-              "time": "12月7日"
+              "source": "格隆汇",
+              "time": "12月8日"
             }
           ]
         },
@@ -107,23 +96,23 @@ const DEFAULT_DATA = {
       "vendors": [
         {
           "name": "阿里云",
-          "news": [
-            {
-              "title": "阿里发布视频生成大模型HappyWan，单次45秒",
-              "summary": "12月8日，阿里巴巴新一代视频生成大模型HappyWan正式发布，在生成时长、全能参考、画面质感、多语言适配及精准编辑等维度全面升级，可单次直出45秒视频，支持70组全模态参考，覆盖数十种语言与方言，支持时间戳精准编辑，已在HappyWan官网、千问AI平台等上线。",
-              "link": "https://www.techweb.com.cn/internet/2026-12-08/2981177.shtml",
-              "tags": [
-                "视频生成",
-                "HappyWan"
-              ],
-              "source": "TechWeb",
-              "time": "12月8日"
-            }
-          ]
+          "news": []
         },
         {
           "name": "火山引擎",
-          "news": []
+          "news": [
+            {
+              "title": "字节组织调整，梁汝波兼任大模型负责人",
+              "summary": "12月8日，字节跳动宣布进行新一轮组织架构调整，在保持业务线相对独立的同时推行产品与技术职能化。信息平台业务将抖音、TikTok、头条、番茄小说和红果短剧的产品战略、研发、算法团队整合，分别由支颖、梁宇明、刘作涛负责；AI业务方面由CEO梁汝波兼任大模型部门负责人，「创造力服务平台」负责人谭待向梁汝波汇报。",
+              "link": "https://m.nbd.com.cn/articles/2026-12-08/4673081.html",
+              "tags": [
+                "组织架构",
+                "大模型"
+              ],
+              "source": "每日经济新闻",
+              "time": "12月8日"
+            }
+          ]
         },
         {
           "name": "DeepSeek",
@@ -131,7 +120,19 @@ const DEFAULT_DATA = {
         },
         {
           "name": "腾讯",
-          "news": []
+          "news": [
+            {
+              "title": "腾讯WorkBuddy接入苹果办公三件套",
+              "summary": "12月9日消息，腾讯WorkBuddy宣布成为国内首个接入苹果办公三件套（Keynote、Pages、Numbers）的办公智能体。借助Apple提供的MCP协议，用户在Mac上完成授权后即可让WorkBuddy直接读取和编辑已打开的文稿，对话中提出的修改会实时显示在原App窗口内，无需来回粘贴。",
+              "link": "https://m.thepaper.cn/newsDetail_forward_34656364",
+              "tags": [
+                "办公智能体",
+                "MCP"
+              ],
+              "source": "澎湃新闻",
+              "time": "12月9日"
+            }
+          ]
         },
         {
           "name": "小米",
@@ -157,50 +158,66 @@ const DEFAULT_DATA = {
           "name": "其他厂商",
           "cards": [
             {
+              "title": "AMD",
+              "news": [
+                {
+                  "title": "AMD管理层调整，李飞飞出任首席科学家",
+                  "summary": "当地时间12月8日，AMD公布管理层调整，确认执行副总裁兼首席科学家李飞飞将领导AMD研究院，把前沿技术研究和AI模型研究纳入同一团队。李飞飞已于11月随World Labs收购加入AMD，直接向CEO苏姿丰汇报。同时CTO马克·皮珀马斯特升任总裁并兼任CTO，AMD将GPU、架构、芯片设计等纳入扩大的AI部门。",
+                  "link": "https://tech.ifeng.com/c/8yicmIksdFZ",
+                  "tags": [
+                    "高管变动",
+                    "AI研究"
+                  ],
+                  "source": "凤凰网",
+                  "time": "当地时间12月8日"
+                }
+              ]
+            },
+            {
+              "title": "蚂蚁",
+              "news": [
+                {
+                  "title": "蚂蚁整合灵光阿宝团队，加码个人智能体",
+                  "summary": "12月8日消息，据《科创板日报》报道，蚂蚁集团进一步聚焦个人智能体领域，近日整合灵光、阿宝产研团队成立新的灵光团队，由灵光负责人蔡伟负责。灵光2.0定位于「能管事的个人AI助理」，上线两周事务托管量超300万项、任务执行量超1100万次，用户规模突破2000万。",
+                  "link": "https://m.jiemian.com/article/15421745.html",
+                  "tags": [
+                    "个人智能体",
+                    "灵光"
+                  ],
+                  "source": "界面新闻",
+                  "time": "12月8日"
+                }
+              ]
+            },
+            {
               "title": "MiniMax",
               "news": [
                 {
-                  "title": "MiniMax开源MFlashKV，降KV Cache成本约99%",
-                  "summary": "12月8日，MiniMax正式开源高性能加速基础组件MFlashKV，该组件是MiniMax M4使用的技术方案之一，支持加速器直接对远端NVMe SSD中的KV Block进行异步读写，面向大模型长上下文推理场景。在M4实验中SSD方案每输出Token耗时等指标已与全显存方案持平，采用全国产SSD可降低约99.4%成本，已适配华为昇腾950DT。",
-                  "link": "https://www.chinanews.com.cn/cj/2026/12-08/10744861.shtml",
+                  "title": "MiniMax发布Code技术报告并开源核心代码",
+                  "summary": "12月9日消息，MiniMax发布MiniMax Code技术报告并宣布将核心代码以MIT协议开源。在覆盖软件工程、终端、浏览器、桌面操作和深度检索的230个任务盲测中，MiniMax Code得分57.59%与Claude Code的58.18%无显著差异，但单任务Token消耗降低57.1%、加权成本降低55.1%，并引入Window Freeze等机制减少「上下文税」。",
+                  "link": "https://www.php.cn/faq/3538144.html",
                   "tags": [
                     "开源",
-                    "KV Cache"
+                    "编程Agent"
                   ],
-                  "source": "中新网",
-                  "time": "12月8日"
+                  "source": "PHP中文网",
+                  "time": "12月9日"
                 }
               ]
             },
             {
-              "title": "苹果",
+              "title": "生数科技",
               "news": [
                 {
-                  "title": "苹果高管反对重构iOS，拟增强Siri智能体能力",
-                  "summary": "12月8日消息，据彭博社记者古尔曼透露，苹果软件工程高级副总裁克雷格·费德里吉在内部表态反对从根本上重构iOS系统。苹果注意到Meta Muse、ChatGPT Dots等智能体的发展后，计划最早明年为Siri推出一系列新功能增强其智能体能力，更倾向在现有系统基础上升级Siri。",
-                  "link": "https://finance.sina.cn/stock/jdts/2026-12-07/detail-inkchzeq6620369.d.html",
+                  "title": "生数科技开放Vidu S3权重，可实时驱动数字人",
+                  "summary": "12月9日消息，生数科技开放视频生成模型Vidu S3权重，可实时驱动数字人和编辑视频，8张消费级GPU即可跑1080p实时数字人。",
+                  "link": "https://my.oschina.net/u/9487999/blog/19829898",
                   "tags": [
-                    "Siri",
-                    "智能体"
+                    "开源",
+                    "视频模型"
                   ],
-                  "source": "新浪财经",
-                  "time": "12月8日"
-                }
-              ]
-            },
-            {
-              "title": "摩尔线程",
-              "news": [
-                {
-                  "title": "摩尔线程MTT S5000实现2万卡单体智算交付",
-                  "summary": "12月6日，摩尔线程披露其全功能GPU产品MTT S5000首次在单体智算集群层面实现2万卡交付，相关GPU智算集群已全部上架并点亮。12月7日摩尔线程解禁日股价翻红，当日成交金额超84亿元。",
-                  "link": "https://finance.cnr.cn/ycbd/20261206/t20261206_527894850.shtml",
-                  "tags": [
-                    "GPU",
-                    "智算集群"
-                  ],
-                  "source": "央广网",
-                  "time": "12月6日"
+                  "source": "开源中国",
+                  "time": "12月9日"
                 }
               ]
             }
@@ -210,18 +227,34 @@ const DEFAULT_DATA = {
           "name": "自动驾驶",
           "cards": [
             {
-              "title": "特斯拉",
+              "title": "智驾险",
               "news": [
                 {
-                  "title": "马斯克承认特斯拉HW3芯片存在硬件缺陷",
-                  "summary": "12月8日消息，特斯拉CEO马斯克承认2019年开始量产装车的HW3自动驾驶芯片存在硬件缺陷，有效内存带宽仅为新一代AI4芯片的八分之一。目前全球约400万辆特斯拉搭载HW3硬件，虽尝试通过模型蒸馏推出V14 Lite版本适配，但HW3仍难以运行完整的FSD V15。马斯克认可通过购车折扣或权益迁移补偿老车主的思路。",
-                  "link": "https://chejiahao.autohome.com.cn/info/27063396",
+                  "title": "国内首个智驾险在北京试点落地",
+                  "summary": "12月8日消息，据《财经》杂志报道，国内首个智能网联新能源汽车商业保险在北京开启试点，覆盖L2至L4级智能网联新能源汽车，首批纳入八家车企的372款L2级家用车型，包括北汽、理想、小米、赛力斯、蔚来、吉利、一汽和小鹏。保障场景将高速领航、城市领航、自动泊车及OTA升级等纳入责任范围。",
+                  "link": "http://auto.anhuinews.com/rdzx/202612/t20261209_9896239.html",
                   "tags": [
-                    "FSD",
-                    "芯片缺陷"
+                    "智驾险",
+                    "试点"
                   ],
-                  "source": "汽车之家",
+                  "source": "中安在线",
                   "time": "12月8日"
+                }
+              ]
+            },
+            {
+              "title": "智驾收费",
+              "news": [
+                {
+                  "title": "多家车企对智驾收费与否产生分歧",
+                  "summary": "12月9日消息，理想汽车回应称在L2阶段不对高阶辅助驾驶软件额外收费；小鹏计划明年二季度向新购车用户推出图灵AI智驾付费订阅；蔚来ES6的NOP+全域领航辅助按月订阅收费380元。何小鹏谈到高阶功能需要在用车周期内持续投入研发、数据和算力。",
+                  "link": "https://finance.cctv.com/2026/12/09/ARTI7ZNKXk2TFj6bNF0cgi1G261209.shtml",
+                  "tags": [
+                    "智驾收费",
+                    "商业模式"
+                  ],
+                  "source": "央视网",
+                  "time": "12月9日"
                 }
               ]
             }
@@ -229,7 +262,40 @@ const DEFAULT_DATA = {
         },
         {
           "name": "具身智能",
-          "cards": []
+          "cards": [
+            {
+              "title": "千寻智能",
+              "news": [
+                {
+                  "title": "千寻智能开源具身基础模型Spirit v1.8",
+                  "summary": "12月8日，千寻智能面向全球开源新一代具身基础模型Spirit v1.8。针对操作数据持续增加、能力收益却未必同步增长的「数据虚胖」难题，Spirit v1.8通过协同优化数据质量、多样性与训练配比改善Scaling学习曲线，预训练500小时性能超上代5000小时版本。",
+                  "link": "https://tech.ifeng.com/c/8ygxql77EkA",
+                  "tags": [
+                    "具身智能",
+                    "开源"
+                  ],
+                  "source": "凤凰网",
+                  "time": "12月8日"
+                }
+              ]
+            },
+            {
+              "title": "苹果",
+              "news": [
+                {
+                  "title": "曝苹果拟2027年推机械臂版HomeView智能屏",
+                  "summary": "12月9日消息，据彭博社报道，苹果正计划在2027年底前推出一款搭载机械臂的HomeView智能家居设备，最快可能于明年6月WWDC亮相。新设备内部代号J595，配备约9英寸屏幕，机械臂可上下左右移动，底座支持360度旋转，苹果希望它成为AI家庭伴侣。现款HomeView售价299美元。",
+                  "link": "https://i.ifeng.com/c/8yhlwJFtaS6",
+                  "tags": [
+                    "机械臂",
+                    "智能家居"
+                  ],
+                  "source": "凤凰网",
+                  "time": "12月9日"
+                }
+              ]
+            }
+          ]
         },
         {
           "name": "AI出海",
@@ -239,18 +305,34 @@ const DEFAULT_DATA = {
           "name": "投资资讯",
           "cards": [
             {
-              "title": "蓝色起源",
+              "title": "雷鸟创新 C轮",
               "news": [
                 {
-                  "title": "蓝色起源首轮外部融资超100亿美元，OpenAI英伟达入局",
-                  "summary": "12月7日消息，贝索斯旗下蓝色起源完成超100亿美元融资，这是其首次面向外部投资者募资，投后估值约1400亿美元。本轮由Coatue和贝索斯共同领投，阵容包含OpenAI、英伟达、亚马逊，摩根大通、高盛、富达等机构也参与。资金将用于推进新格伦火箭高频发射、TeraWave卫星互联网及「Project Sunrise」轨道数据中心系统研发。",
-                  "link": "http://finance.sina.com.cn/stock/bxjj/2026-12-07/doc-inkcisac3328014.shtml",
+                  "title": "雷鸟创新完成数亿元C轮融资，德礼高入股",
+                  "summary": "12月9日消息，智能眼镜厂商雷鸟创新宣布完成数亿元C轮融资，携手欧洲老牌眼镜集团德礼高，多名老股东超额追投。雷鸟创新全球出货量已突破100万台。",
+                  "link": "https://www.stcn.com/article/detail/4371372.html",
                   "tags": [
-                    "融资",
-                    "蓝色起源"
+                    "AI眼镜",
+                    "融资"
                   ],
-                  "source": "新浪财经",
-                  "time": "12月7日"
+                  "source": "证券时报",
+                  "time": "12月9日"
+                }
+              ]
+            },
+            {
+              "title": "Viktor B轮",
+              "news": [
+                {
+                  "title": "AI办公助手Viktor融资1亿美元，估值20亿美元",
+                  "summary": "12月9日消息，总部位于波兰的AI办公助手Viktor完成由DST领投的1亿美元B轮融资，估值达20亿美元，高于今年5月的4.5亿美元。Viktor致力于打造像虚拟同事一样工作的AI智能体。",
+                  "link": "http://news.iheima.com/article-405271.html",
+                  "tags": [
+                    "AI办公",
+                    "融资"
+                  ],
+                  "source": "i黑马",
+                  "time": "12月9日"
                 }
               ]
             }
@@ -260,17 +342,17 @@ const DEFAULT_DATA = {
           "name": "行业趋势&观点",
           "cards": [
             {
-              "title": "美国国家安全局",
+              "title": "段永平",
               "news": [
                 {
-                  "title": "谷歌OpenAI Anthropic应NSA要求暂停AI密码学研究",
-                  "summary": "12月8日消息，美国国家安全局（NSA）正在考虑对利用AI破解密码的研究实施广泛限制，已要求谷歌、OpenAI和Anthropic停止利用AI寻找加密系统中的漏洞，三家公司均同意并暂停了AI驱动的密码学研究工作。此前OpenAI和Anthropic表示分别发现部分互联网加密保护机制存在弱点并已向美国政府报告。",
-                  "link": "https://www.tmtpost.com/agent/ai-article/24201",
+                  "title": "段永平：Claude已写99%代码，码农工作大概没了",
+                  "summary": "12月8日消息，投资人段永平12月7日在社交平台回复网友时表示：「现在还写什么代码啊？Claude已经写了99%的代码了，码农的工作大概是没了啊。」他同时表示AI才开始，未必啥都比人强。此前微软Copilot负责人拉曼纳本月初表示，逐行读写代码的时代已经过去，未来开发者将更多通过自然语言向AI描述软件需求。",
+                  "link": "https://app.myzaker.com/news/article.php?pk=6b1768ca8e9f095baf16aa9e",
                   "tags": [
-                    "密码学",
-                    "监管"
+                    "AI编程",
+                    "行业观点"
                   ],
-                  "source": "钛媒体",
+                  "source": "ZAKER",
                   "time": "12月8日"
                 }
               ]
