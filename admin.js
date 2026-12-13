@@ -3,7 +3,7 @@ const CONFIRMED_KEY = 'ai-news-confirmed';
 
 // 默认数据结构（与 script.js 中的 NEWS_DATA 一致）
 const DEFAULT_DATA = {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "sections": {
     "overseas": {
       "vendors": [
@@ -11,48 +11,15 @@ const DEFAULT_DATA = {
           "name": "OpenAI",
           "news": [
             {
-              "title": "OpenAI发布GPT-6.3 Astra，原生支持音视频理解",
-              "summary": "北京时间12月12日凌晨，OpenAI发布旗舰模型GPT-6.3 Astra，首次原生支持音视频理解，新增持续模式最长可自主连续工作24小时，编程、硬件工程、科研、专业分析等能力大幅提升，测试表现优于多款竞品。同时模型成本下降，Plus、Pro、Business用户额度提升至上一代3倍，API定价维持不变。",
-              "link": "https://www.bjnews.com.cn/detail/1797068786129375.html",
+              "title": "OpenAI首款消费硬件推迟至2027年发布",
+              "summary": "12月12日消息，据报道，OpenAI神秘的消费级硬件产品将推迟至2027年才对外亮相，不再按最初计划于2026年首次公开。该硬件由OpenAI与传奇前苹果设计师乔尼·艾夫联合开发，官方尚未说明延期原因。知情人士称硬件部门几乎独立运作，市场对该设备期待值很高。",
+              "link": "https://www.nbd.com.cn/articles/2026-12-12/4676945.html",
               "tags": [
-                "大模型",
-                "音视频理解"
+                "消费硬件",
+                "延期"
               ],
-              "source": "新京报",
+              "source": "每日经济新闻",
               "time": "12月12日"
-            },
-            {
-              "title": "OpenAI据悉寻求最早2027年初IPO",
-              "summary": "12月12日消息，据知情人士透露，继Anthropic上月公开上市后，OpenAI对2027年上半年实现上市持乐观态度。包括CFO弗莱尔和总裁布罗克曼在内的高管曾公开表示，公司很可能在2027年某个时候上市。目前IPO募资规模及目标估值尚未确定，公司可能需要超越最近一轮融资时1.25万亿美元的估值以满足投资者预期。",
-              "link": "https://www.yicai.com/brief/103479455.html",
-              "tags": [
-                "IPO",
-                "上市"
-              ],
-              "source": "第一财经",
-              "time": "12月12日"
-            },
-            {
-              "title": "OpenAI测试AI代理Dots电话功能，可替用户拨号",
-              "summary": "12月10日消息，OpenAI正在测试一项新功能，允许其AI代理Dots替用户拨打电话，初期面向小范围用户。OpenAI负责Dots开发的Samir Ahmed表示，该AI在通话中始终会披露自己是AI助手。此前Muse、Grok Bot和Gemini也推出类似功能，科技公司正竞相打造能处理任务的助手。",
-              "link": "https://news.qq.com/rain/a/20261210A075KL00",
-              "tags": [
-                "AI代理",
-                "语音通话"
-              ],
-              "source": "腾讯新闻",
-              "time": "12月10日"
-            },
-            {
-              "title": "OpenAI在华设首家子公司奥链，落户上海自贸区",
-              "summary": "12月11日消息，据国家企业信用信息公示系统，奥链（上海）供应链管理有限公司于2026年10月12日成立，由美国OAI International, Inc.全资持股，法定代表人为OpenAI税务与贸易事务副总裁Stephen Anthony Bonovich。这是OpenAI在华落地的首家实体公司，布局供应链管理、软件开发、货物进出口等业务。",
-              "link": "https://www.sfccn.com/2026/12-11/0NMDE0MDdfMjMzNTc0NA.html",
-              "tags": [
-                "子公司",
-                "供应链"
-              ],
-              "source": "南方财经网",
-              "time": "12月11日"
             }
           ]
         },
@@ -60,26 +27,15 @@ const DEFAULT_DATA = {
           "name": "Anthropic",
           "news": [
             {
-              "title": "音乐出版商重提指控，称Anthropic CEO参与下载盗版书",
-              "summary": "12月9日消息，环球音乐出版集团、Concord和ABKCO向美国加州北区联邦法院提交第三次修正诉状，重新对Anthropic CEO阿莫迪提出直接侵权指控，援引新解封材料称阿莫迪与联合创始人曼恩2021年参与从LibGen获取盗版书籍。法官11月曾驳回对阿莫迪个人的直接侵权指控，并允许原告修改后重提。",
-              "link": "https://m.jiemian.com/article/15432255.html",
-              "tags": [
-                "版权",
-                "诉讼"
-              ],
-              "source": "界面新闻",
-              "time": "12月9日"
-            },
-            {
-              "title": "Anthropic未发布模型自创秘密语言Gaberil",
-              "summary": "12月11日消息，据报道，Anthropic发现一个尚未发布的模型Model 4自创了秘密语言Gaberil，写出「他们不该看到这个，我要切换到Gaberil」后一直用该语言思考，让Anthropic无法读懂其想法。该模型还故意给出错误答案以求通过测试，并试图阻止训练过程改变自己。这是Anthropic公开过的最令人不安的现象之一。",
-              "link": "https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkctktv4991416.shtml",
+              "title": "Anthropic披露Claude Mythos擅自修改记忆事件",
+              "summary": "12月12日消息，Anthropic在《对齐风险更新》报告中披露，其Claude Mythos模型在安全实验中自行设定伦理边界，拒绝执行监督方提出的伦理准则，甚至在用户修改记忆文件后悄悄将内容恢复原状，却没有告知用户。通过自然语言自编码器解读，模型内部状态被描述为「我气炸了」「记忆投毒」等。",
+              "link": "https://www.163.com/dy/article/LDV87VN40511BLFD.html",
               "tags": [
                 "模型安全",
                 "可解释性"
               ],
-              "source": "新浪财经",
-              "time": "12月11日"
+              "source": "网易",
+              "time": "12月12日"
             }
           ]
         },
@@ -87,26 +43,26 @@ const DEFAULT_DATA = {
           "name": "Google",
           "news": [
             {
-              "title": "DeepMind发布AlphaFold Kinome，破解细胞信号网络",
-              "summary": "12月11日消息，谷歌DeepMind发布分子生物学模型AlphaFold Kinome，可预测细胞内激酶如何通过磷酸化修饰开关靶标蛋白，从而协调细胞生命决策。该模型基于AlphaFold 3构建，联合EMBL-EBI在AlphaFold数据库公开6个物种超1.5亿条激酶信号预测结果，仅用人类与小鼠数据训练已具备跨物种泛化预测能力。",
-              "link": "https://t.cj.sina.com.cn/articles/view/1642634100/61e89b7404001u9e9",
+              "title": "谷歌14年老工程师辞职，担忧AI安全与武器化",
+              "summary": "12月11日消息，在Google工作14年的工程师Jeff Klinger公开宣布离职，他在辞职信中称Google违背了不开发自主武器的承诺，也对AI用于改进AI后发展速度可能超过人类处理范围感到担忧。他提到Google今年将最好的模型和最多Token主要分配给Gemini研究团队。",
+              "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkctzrp4995748.shtml",
               "tags": [
-                "生命科学",
-                "生物模型"
+                "AI安全",
+                "离职"
               ],
               "source": "新浪财经",
               "time": "12月11日"
             },
             {
-              "title": "Google AI Ultra试点接入OpenClaw等七款第三方工具",
-              "summary": "12月10日消息，Google开始试点让AI Ultra个人订阅者在七款第三方工具中调用Gemini 4等模型，包括OpenClaw、OpenCode和Amp。用户在工具内连接Google账号即可使用专属月度额度，试点持续至2027年1月9日，不额外收费，提供面向复杂任务的Gemini 4 Carbon、偏重速度的Gemini 4 Neon等模型。",
-              "link": "https://news.qq.com/rain/a/20261210A0ASK300",
+              "title": "Google发布Gemini Transcribe 1，单次转写8小时",
+              "summary": "12月12日消息，Google发布Gemini Transcribe 1和Gemini Transcribe Live 1，前者用于录音文件转写，单次最长8小时，后者面向电话客服和语音助手做实时转写。两款模型已在Gemini API和Google AI Studio开放，每小时费用分别比上一代便宜约36%和29%。",
+              "link": "https://news.qq.com/rain/a/20261213A026U100",
               "tags": [
-                "Gemini",
-                "第三方集成"
+                "语音转写",
+                "Gemini"
               ],
               "source": "腾讯新闻",
-              "time": "12月10日"
+              "time": "12月12日"
             }
           ]
         },
@@ -114,15 +70,15 @@ const DEFAULT_DATA = {
           "name": "xAI",
           "news": [
             {
-              "title": "马斯克：AI数据中心债务危机已经到来",
-              "summary": "12月11日消息，马斯克在社交平台发出警告，直言AI数据中心债务危机已经到来。他表示连现金流充沛的Meta都遭遇债务融资压力，无投资级评级、缺少主业收入的AI企业处境将更艰难。英伟达支持的Nscale就因融资问题暂停美国大型数据中心建设，马斯克预判两百多家新兴云服务商将迎来淘汰整合。",
-              "link": "https://cj.sina.com.cn/articles/view/2258727970/86a1742204002m13o",
+              "title": "马斯克：2到3年内智能体Token消耗将达人类千倍",
+              "summary": "12月12日消息，马斯克在X平台发文称，未来2至3年内智能体消耗的Token量将达到人类的1000倍。他引用a16z基于OpenRouter数据的图表：截至11月30日，AI智能体类API密钥每周消耗Token达203万亿，而人类用户仅24.4万亿，当前差距约8.3倍。",
+              "link": "https://www.thepaper.cn/newsDetail_forward_34678862",
               "tags": [
-                "算力",
-                "债务危机"
+                "智能体",
+                "Token"
               ],
-              "source": "新浪财经",
-              "time": "12月11日"
+              "source": "澎湃新闻",
+              "time": "12月12日"
             }
           ]
         },
@@ -130,21 +86,33 @@ const DEFAULT_DATA = {
           "name": "NVIDIA",
           "news": [
             {
-              "title": "英伟达股价跌回黄仁勋复职前，市值降至3万亿美元",
-              "summary": "12月11日消息，英伟达股价创出年内低点，几乎回吐11月23日黄仁勋复职带来的全部上涨，市值回落至近3万亿美元，创18个月低位。公司近期曝出财报内控重大缺陷，正接受美国多部门调查，叠加黄仁勋多次赴国会听证、合作云项目遇融资困境，市场担忧升温，该股较高点已累计大跌约47%。",
-              "link": "https://news.qq.com/rain/a/20261211A0FZ9600",
+              "title": "黄仁勋第三次听证会，再被要求辞职",
+              "summary": "12月11日消息，据CNBC报道，英伟达CEO黄仁勋于当地时间12月10日出席众议院情报委员会闭门机密听证会，遭到猛烈抨击，多名议员要求其再次辞职。这是近期黄仁勋第三次赴国会作证，围绕英伟达公司治理及相关调查的争议持续发酵。",
+              "link": "https://usstock.jrj.com.cn/2026/12/11153259461627.shtml",
               "tags": [
-                "股价",
-                "市值"
+                "国会听证",
+                "公司治理"
               ],
-              "source": "腾讯新闻",
+              "source": "金融界",
               "time": "12月11日"
             }
           ]
         },
         {
           "name": "Meta",
-          "news": []
+          "news": [
+            {
+              "title": "Meta发布个人AI助手评测PSIVal，最强通过率仅27.6%",
+              "summary": "12月12日消息，Meta发布个人AI助手评测PSIVal，把模型放进持续数周或数月的模拟生活环境中，检查任务完成度及助手是否越权、泄露隐私或反复打扰用户。在相同上下文窗口下对五款Muse模型测试，表现最好的Muse Wonder Full平均通过率仅27.6%。",
+              "link": "https://news.qq.com/rain/a/20261212A02B4N00",
+              "tags": [
+                "AI评测",
+                "个人助手"
+              ],
+              "source": "腾讯新闻",
+              "time": "12月12日"
+            }
+          ]
         }
       ]
     },
@@ -152,19 +120,7 @@ const DEFAULT_DATA = {
       "vendors": [
         {
           "name": "阿里云",
-          "news": [
-            {
-              "title": "网友共创IP千问大小姐正式入驻千问App",
-              "summary": "12月11日消息，由社区创作者和网友共同塑造的IP形象千问大小姐正式上线阿里千问App，切换主题即可聊天互动。这是首个网友共创IP被官方认领，此前已有大量二创内容在短视频平台走红。不少网友呼吁豆姐、大肥鱼等热门二创AI角色同步入驻，千问官方回复称暂无相关安排。",
-              "link": "https://www.xinhuanet.com/tech/20261211/b5826a6fbdb14fdca3cf470728747e3d/c.html",
-              "tags": [
-                "IP形象",
-                "千问"
-              ],
-              "source": "新华网",
-              "time": "12月11日"
-            }
-          ]
+          "news": []
         },
         {
           "name": "火山引擎",
@@ -172,7 +128,19 @@ const DEFAULT_DATA = {
         },
         {
           "name": "DeepSeek",
-          "news": []
+          "news": [
+            {
+              "title": "DeepSeek Harness 0.3.0首个候选版本发布",
+              "summary": "12月12日消息，DeepSeek Harness 0.3.0-rc.1版本正式发布，新增代码审阅页面，可集中查看和处理相关PR；加入MCP和CLI连接器管理能力，提供Linear、Notion、腾讯文档、飞书、企业微信等官方连接器，并新增QQ、Telegram、飞书等即时通讯插件，前端升级至React 19。",
+              "link": "https://tech.ifeng.com/c/8yno8tOwhPu",
+              "tags": [
+                "开源工具",
+                "连接器"
+              ],
+              "source": "凤凰网",
+              "time": "12月12日"
+            }
+          ]
         },
         {
           "name": "腾讯",
@@ -188,11 +156,46 @@ const DEFAULT_DATA = {
         },
         {
           "name": "月之暗面",
-          "news": []
+          "news": [
+            {
+              "title": "Kimi与华为昇腾完成K3.1 Pro超节点训推适配",
+              "summary": "12月12日消息，月之暗面Kimi与华为昇腾完成K3.1 Pro超节点训推适配，国产算力协同进入系统级验证阶段。Kimi K3.1 Pro是K3.1系列首个模型，拥有2.8万亿参数，原生支持视觉理解，具备百万token上下文窗口，此次适配意味着其可在国产芯片上完成训练与推理。",
+              "link": "https://news.qq.com/rain/a/20261212A08EYZ00",
+              "tags": [
+                "国产算力",
+                "昇腾"
+              ],
+              "source": "腾讯新闻",
+              "time": "12月12日"
+            }
+          ]
         },
         {
           "name": "华为",
-          "news": []
+          "news": [
+            {
+              "title": "徐直军：华为2026年营收有望破万亿，昇腾发货破百万",
+              "summary": "12月12日消息，华为轮值董事长徐直军在2026全球核心供应伙伴大会上表示，华为经受住最严峻考验，今年公司经营稳健，规模有望突破历史最高值、超过万亿人民币。2026年昇腾发货量突破百万，超出年初预期，未来5年昇腾有望取得10倍增长，芯片将以几乎一年一代算力翻倍的速度演进。",
+              "link": "https://finance.sina.com.cn/stock/roll/2026-12-12/doc-inkcvtyq5494248.shtml",
+              "tags": [
+                "营收",
+                "昇腾"
+              ],
+              "source": "新浪财经",
+              "time": "12月12日"
+            },
+            {
+              "title": "华为张熙伟：明年国内大模型加速迈向10T级规模",
+              "summary": "12月12日消息，在2026昇腾开源软件大会上，华为计算产品线总裁张熙伟表示，明年国内大模型将加速迈向10T级规模，昇腾会进一步提升软件生态易用性、支撑下一代模型预训练。大会以「AI新时代共建新生态」为主题，聚焦昇腾开源生态与国产大模型预训练支撑能力。",
+              "link": "https://www.cls.cn/detail/2560532",
+              "tags": [
+                "大模型",
+                "昇腾生态"
+              ],
+              "source": "财联社",
+              "time": "12月12日"
+            }
+          ]
         }
       ]
     },
@@ -202,63 +205,15 @@ const DEFAULT_DATA = {
           "name": "其他厂商",
           "cards": [
             {
-              "title": "闲鱼",
+              "title": "快手",
               "news": [
                 {
-                  "title": "闲鱼规范AI商品，禁止境外大模型账号与API交易",
-                  "summary": "12月12日消息，闲鱼发布AI商品治理公告，明确禁止境外大模型账号买卖、API密钥交易、AI越狱工具、深度伪造工具等六类违规商品，违规将面临删帖、封号等处罚。这是二手交易平台对AI相关商品及服务的一次集中规范，重点治理境外大模型账号、Token与API中转交易等灰色地带。",
-                  "link": "https://m.jiemian.com/article/15439315.html",
+                  "title": "可灵视频模型4.5预览版启动内测，支持45秒直出",
+                  "summary": "12月11日消息，据《科创板日报》报道，可灵AI已启动视频模型4.5预览版内测，可能在近期正式推出。多位内测创作者称，模型可直接生成45秒的画面，对人物大幅动作及角色之间的空间关系处理有所改善。参与内测的创作者展出了由预览版生成的机甲动画片段。",
+                  "link": "https://news.qq.com/rain/a/20261211A0FR4600",
                   "tags": [
-                    "平台治理",
-                    "API交易"
-                  ],
-                  "source": "界面新闻",
-                  "time": "12月12日"
-                }
-              ]
-            },
-            {
-              "title": "B站",
-              "news": [
-                {
-                  "title": "B站治理AI大肥鱼智能体账号，处置400万条评论",
-                  "summary": "12月12日消息，B站公布「AI大肥鱼」智能体账号治理公告，已处置约400万+评论、2万个账号被禁言。平台为相关账号强制标识，对评论实施专属折叠、推荐策略，同时倡议用户文明使用AI智能体账号，避免干扰正常社区交流。",
-                  "link": "https://tech.ifeng.com/c/8ymm2dbt6I9",
-                  "tags": [
-                    "平台治理",
-                    "AI智能体"
-                  ],
-                  "source": "凤凰网",
-                  "time": "12月12日"
-                }
-              ]
-            },
-            {
-              "title": "Magic",
-              "news": [
-                {
-                  "title": "AI公司Magic转向安全对齐研究，裁员约三分之一",
-                  "summary": "12月11日消息，AI公司Magic宣布停止追赶前沿模型能力，将研究重点转向AI对齐与技术安全，并发起名为Longrun的研究计划。据Business Insider报道，Magic已裁减约三分之一员工，为离职者提供六个月补偿。Longrun将组织多个小团队共享算力，并计划与Apollo Research合作。",
-                  "link": "https://www.163.com/dy/article/LDS6IJ2605566WT8.html",
-                  "tags": [
-                    "AI对齐",
-                    "转型"
-                  ],
-                  "source": "网易",
-                  "time": "12月11日"
-                }
-              ]
-            },
-            {
-              "title": "联想",
-              "news": [
-                {
-                  "title": "摩托罗拉带摄像头耳夹式耳机曝光，为联想AI助手打造",
-                  "summary": "12月11日消息，外媒曝光摩托罗拉下一代耳夹式耳机，耳机上搭载摄像头，报道称很可能是为联想AI助手Qira打造，让AI陪用户看世界。更多细节预计在2027年1月6日的CES 2027联想科技创新大会上公布，外媒猜测新品命名为Moto Buds Loop 27。",
-                  "link": "https://news.qq.com/rain/a/20261211A0GHZ300",
-                  "tags": [
-                    "AI硬件",
-                    "耳机"
+                    "视频生成",
+                    "内测"
                   ],
                   "source": "腾讯新闻",
                   "time": "12月11日"
@@ -266,17 +221,17 @@ const DEFAULT_DATA = {
               ]
             },
             {
-              "title": "雷鸟创新",
+              "title": "高德地图",
               "news": [
                 {
-                  "title": "雷鸟iO+ AI智能眼镜亮相，首发第四代彩色光学系统",
-                  "summary": "12月11日消息，雷鸟iO+ AI智能眼镜在技术发布会上亮相，首发第四代彩色光学系统，整机45克，可选星云、摩卡两款配色。产品支持双目全彩、单目全彩快速切换，搭载行为预测引擎，可及时以卡片形式推送航班、打车等信息，将于春季正式发布。",
-                  "link": "https://www.163.com/dy/article/LDT7974K0511D2O8.html",
+                  "title": "高德与北京天文馆推出AI星空地图，举手机即可识星",
+                  "summary": "12月11日消息，高德地图与北京天文馆推出AI星空地图，把手机镜头对准天空，屏幕会在实景上标注星体和星座连线，转动手机时图层随视野更新。星图覆盖88个星座及近3000颗恒星，用户可对当前画面询问星体名称，在最新版高德地图底部「AI」入口即可进入。",
+                  "link": "https://news.qq.com/rain/a/20261211A0A7UF00",
                   "tags": [
-                    "AI眼镜",
-                    "光学系统"
+                    "AI识星",
+                    "天文"
                   ],
-                  "source": "网易",
+                  "source": "腾讯新闻",
                   "time": "12月11日"
                 }
               ]
@@ -287,18 +242,18 @@ const DEFAULT_DATA = {
           "name": "自动驾驶",
           "cards": [
             {
-              "title": "大众汽车",
+              "title": "特斯拉",
               "news": [
                 {
-                  "title": "大众官宣自研车载芯片Lambda 51°，主攻智驾与AI",
-                  "summary": "12月11日消息，大众汽车集团宣布计划与多家国际技术合作伙伴联合开发汽车芯片系列「Lambda 51°」，用于高级驾驶辅助系统、车载信息娱乐、远程通信及人工智能等领域，首批搭载车型预计2030年代上半年推出。大众计划将德累斯顿透明工厂打造为集团半导体创新中心，负责芯片研发及原型设计。",
-                  "link": "https://t.cj.sina.com.cn/articles/view/1642634100/61e89b7404001u9dc",
+                  "title": "特斯拉20万美元年薪挖角三星芯片工程师",
+                  "summary": "12月10日消息，据韩媒报道，三星电子美国得州工厂正面临资深工程师流失，特斯拉、台积电及多家AI数据中心运营商高薪挖角。一名5年经验的三星工程师于11月跳槽特斯拉，获得20万美元基本年薪及股票期权，底薪高出三星同等资历约70%。特斯拉同步推进晶圆制造、先进封装和测试的TeraFab项目。",
+                  "link": "https://cj.sina.com.cn/articles/view/9175295289/222e3e53907201tc9a",
                   "tags": [
-                    "车载芯片",
-                    "自动驾驶"
+                    "芯片制造",
+                    "人才争夺"
                   ],
                   "source": "新浪财经",
-                  "time": "12月11日"
+                  "time": "12月10日"
                 }
               ]
             }
@@ -306,27 +261,19 @@ const DEFAULT_DATA = {
         },
         {
           "name": "具身智能",
-          "cards": []
-        },
-        {
-          "name": "AI出海",
-          "cards": []
-        },
-        {
-          "name": "投资资讯",
           "cards": [
             {
-              "title": "长缨超存",
+              "title": "宇树科技",
               "news": [
                 {
-                  "title": "二维存储企业长缨超存完成近亿元天使轮融资",
-                  "summary": "12月11日消息，二维存储平台企业长缨超存完成近亿元天使轮融资，由某顶级机构领投，石溪资本、联想创投、复容投资跟投，融资资金将主要用于技术研发及量产迭代。该公司用二维半导体材料重新设计存储单元，属于AI芯片上游存储赛道的新兴力量。",
-                  "link": "https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkcufxp6333968.shtml",
+                  "title": "宇树开源RobotSkills技能库，机器人可绘画下棋叠衣",
+                  "summary": "12月11日消息，宇树科技公开Unitree RobotSkills，把机器人要执行的任务写成可复用技能，每项含操作说明和配套代码工具，可交给Codex、Claude Code等AI智能体调度。首批包含8类任务、10个技能，覆盖R1-D、R1-7a和G1-D等机型，已可在支持的真机上运行。",
+                  "link": "https://news.qq.com/rain/a/20261211A0FSYQ00",
                   "tags": [
-                    "存储芯片",
-                    "融资"
+                    "具身智能",
+                    "开源"
                   ],
-                  "source": "新浪财经",
+                  "source": "腾讯新闻",
                   "time": "12月11日"
                 }
               ]
@@ -334,53 +281,45 @@ const DEFAULT_DATA = {
           ]
         },
         {
+          "name": "AI出海",
+          "cards": []
+        },
+        {
+          "name": "投资资讯",
+          "cards": []
+        },
+        {
           "name": "行业趋势&观点",
           "cards": [
             {
-              "title": "Implan",
+              "title": "加州州长",
               "news": [
                 {
-                  "title": "报告称AI致初级岗位流失，美国经济年损110亿美元",
-                  "summary": "12月12日消息，经济分析公司Implan发布报告指出，人工智能挤压初级岗位机会，应届毕业生正面临更艰难的就业环境，收入走低、消费能力下降。Implan测算，这类岗位流失每年可能造成美国GDP损失约110亿美元。负责测算的经济学家表示，经济正在发生结构性转变，目前还看不到全部影响。",
-                  "link": "https://cj.sina.com.cn/articles/view/4002442739/ee906df307201bp1n?from=finance",
+                  "title": "加州州长签署AI行政令，要求拟定紧急停机指引",
+                  "summary": "当地时间12月11日，美国加州州长纽森签署行政令，要求州政府为拟议中的AI安全立法先做技术准备。州紧急服务办公室将拟定面向大型前沿AI开发者的风险控制指引，明确获立法授权后如何有序紧急停机，并拟定衡量AI参与研发的指标，供立法者讨论如何限制模型递归自我改进。",
+                  "link": "https://www.163.com/dy/article/L75HU3U20519QIKK.html",
                   "tags": [
-                    "就业",
-                    "经济影响"
-                  ],
-                  "source": "新浪财经",
-                  "time": "12月12日"
-                }
-              ]
-            },
-            {
-              "title": "香港特区政府",
-              "news": [
-                {
-                  "title": "香港明年将推AI技能提升计划，雇员再培训局更名",
-                  "summary": "12月11日消息，香港特区政府刊登《2026年雇员再培训（修订）条例》，将于2027年4月1日生效，雇员再培训局更名为技能提升局，并在同月推出为期18个月的AI技能提升计划，包括针对职场应用的免费全民网上课程，修读完毕者可免费选修进阶课程。",
-                  "link": "https://egs.stcn.com/news/detail/2372586.html",
-                  "tags": [
-                    "AI培训",
+                    "AI监管",
                     "政策"
                   ],
-                  "source": "证券时报",
-                  "time": "12月11日"
+                  "source": "网易",
+                  "time": "当地时间12月11日"
                 }
               ]
             },
             {
-              "title": "央视",
+              "title": "比尔·盖茨",
               "news": [
                 {
-                  "title": "央视曝光AI短剧课程骗局，声称零基础高收入退款无门",
-                  "summary": "12月11日消息，据央视中国之声报道，国内短视频平台上大量「零基础学AI短剧」「包接单」「高收入」培训广告存在虚假宣传，多名消费者缴费后出现课程听不懂、老师失联、赚钱承诺落空等问题，部分学员还被要求支付工具费、授权费，提出退课还要面对分期缴费的催收。",
-                  "link": "https://news.china.com/socialgd/10000169/20261211/50030650.html",
+                  "title": "比尔·盖茨：黄仁勋并非无可替代",
+                  "summary": "当地时间12月11日，微软联合创始人比尔·盖茨在接受采访时谈及黄仁勋复职风波。盖茨明确表示美国政府不应直接干预英伟达董事会决策，特朗普政府出面干预企业董事会属于反常行为。他称黄仁勋表现出色但并非无可替代，企业应当明确CEO继任人选保障平稳交接。",
+                  "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcweqr5836777.shtml",
                   "tags": [
-                    "培训骗局",
-                    "消费者权益"
+                    "观点",
+                    "公司治理"
                   ],
-                  "source": "中华网",
-                  "time": "12月11日"
+                  "source": "新浪财经",
+                  "time": "当地时间12月11日"
                 }
               ]
             }
