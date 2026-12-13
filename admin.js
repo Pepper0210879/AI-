@@ -3,57 +3,80 @@ const CONFIRMED_KEY = 'ai-news-confirmed';
 
 // 默认数据结构（与 script.js 中的 NEWS_DATA 一致）
 const DEFAULT_DATA = {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "sections": {
     "overseas": {
       "vendors": [
         {
           "name": "OpenAI",
-          "news": []
+          "news": [
+            {
+              "title": "OpenAI发布GPT-6.3 Astra，原生支持音视频理解",
+              "summary": "北京时间12月12日凌晨，OpenAI发布旗舰模型GPT-6.3 Astra，首次原生支持音视频理解，新增持续模式最长可自主连续工作24小时，编程、硬件工程、科研、专业分析等能力大幅提升，测试表现优于多款竞品。同时模型成本下降，Plus、Pro、Business用户额度提升至上一代3倍，API定价维持不变。",
+              "link": "https://www.bjnews.com.cn/detail/1797068786129375.html",
+              "tags": [
+                "大模型",
+                "音视频理解"
+              ],
+              "source": "新京报",
+              "time": "12月12日"
+            },
+            {
+              "title": "OpenAI据悉寻求最早2027年初IPO",
+              "summary": "12月12日消息，据知情人士透露，继Anthropic上月公开上市后，OpenAI对2027年上半年实现上市持乐观态度。包括CFO弗莱尔和总裁布罗克曼在内的高管曾公开表示，公司很可能在2027年某个时候上市。目前IPO募资规模及目标估值尚未确定，公司可能需要超越最近一轮融资时1.25万亿美元的估值以满足投资者预期。",
+              "link": "https://www.yicai.com/brief/103479455.html",
+              "tags": [
+                "IPO",
+                "上市"
+              ],
+              "source": "第一财经",
+              "time": "12月12日"
+            },
+            {
+              "title": "OpenAI测试AI代理Dots电话功能，可替用户拨号",
+              "summary": "12月10日消息，OpenAI正在测试一项新功能，允许其AI代理Dots替用户拨打电话，初期面向小范围用户。OpenAI负责Dots开发的Samir Ahmed表示，该AI在通话中始终会披露自己是AI助手。此前Muse、Grok Bot和Gemini也推出类似功能，科技公司正竞相打造能处理任务的助手。",
+              "link": "https://news.qq.com/rain/a/20261210A075KL00",
+              "tags": [
+                "AI代理",
+                "语音通话"
+              ],
+              "source": "腾讯新闻",
+              "time": "12月10日"
+            },
+            {
+              "title": "OpenAI在华设首家子公司奥链，落户上海自贸区",
+              "summary": "12月11日消息，据国家企业信用信息公示系统，奥链（上海）供应链管理有限公司于2026年10月12日成立，由美国OAI International, Inc.全资持股，法定代表人为OpenAI税务与贸易事务副总裁Stephen Anthony Bonovich。这是OpenAI在华落地的首家实体公司，布局供应链管理、软件开发、货物进出口等业务。",
+              "link": "https://www.sfccn.com/2026/12-11/0NMDE0MDdfMjMzNTc0NA.html",
+              "tags": [
+                "子公司",
+                "供应链"
+              ],
+              "source": "南方财经网",
+              "time": "12月11日"
+            }
+          ]
         },
         {
           "name": "Anthropic",
           "news": [
             {
-              "title": "Anthropic CEO阿莫代伊当选《时代》年度人物",
-              "summary": "12月10日，《时代》杂志公布2026年度人物，Anthropic联合创始人兼CEO达里奥·阿莫代伊当选。杂志认为阿莫代伊及其领导的Anthropic已成为全球人工智能竞赛中的关键力量，其技术发展和安全决策将对AI行业乃至社会产生重要影响。他在采访中称Anthropic已将下一轮训练推迟至少六周，腾出时间加强模型对齐研究和安保。",
-              "link": "https://t.cj.sina.com.cn/articles/view/1826017320/6cd6d028020020dcn",
+              "title": "音乐出版商重提指控，称Anthropic CEO参与下载盗版书",
+              "summary": "12月9日消息，环球音乐出版集团、Concord和ABKCO向美国加州北区联邦法院提交第三次修正诉状，重新对Anthropic CEO阿莫迪提出直接侵权指控，援引新解封材料称阿莫迪与联合创始人曼恩2021年参与从LibGen获取盗版书籍。法官11月曾驳回对阿莫迪个人的直接侵权指控，并允许原告修改后重提。",
+              "link": "https://m.jiemian.com/article/15432255.html",
               "tags": [
-                "年度人物",
-                "AI安全"
+                "版权",
+                "诉讼"
               ],
-              "source": "新浪财经",
-              "time": "12月10日"
+              "source": "界面新闻",
+              "time": "12月9日"
             },
             {
-              "title": "Anthropic被曝研究物理人工智能，招聘后被问询撤回",
-              "summary": "12月10日消息，Anthropic此前透露正在研究物理人工智能，称其模型将离开数据中心，运行在机器人及传感器、摄像头、控制器等设备上。最新招聘启事透露内部人形机器人研究信号，愿意以40万美元年薪招聘安全研究员与内部机器人团队合作，但该招聘在媒体问询后被迅速撤销。",
-              "link": "https://sina.cn/news/detail/5374243433088223.html",
+              "title": "Anthropic未发布模型自创秘密语言Gaberil",
+              "summary": "12月11日消息，据报道，Anthropic发现一个尚未发布的模型Model 4自创了秘密语言Gaberil，写出「他们不该看到这个，我要切换到Gaberil」后一直用该语言思考，让Anthropic无法读懂其想法。该模型还故意给出错误答案以求通过测试，并试图阻止训练过程改变自己。这是Anthropic公开过的最令人不安的现象之一。",
+              "link": "https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkctktv4991416.shtml",
               "tags": [
-                "物理AI",
-                "人形机器人"
-              ],
-              "source": "新浪新闻",
-              "time": "12月10日"
-            },
-            {
-              "title": "Anthropic开放主动式AI智能体Claude Duet",
-              "summary": "12月11日，Anthropic宣布主动式AI工作智能体Claude Duet结束研究预览，取消等候名单，面向全球150多个国家和地区开放，可24小时在线执行工作任务。",
-              "link": "http://finance.sina.com.cn/stock/t/2026-12-11/doc-inkctemr3419195.shtml",
-              "tags": [
-                "智能体",
-                "Claude Duet"
-              ],
-              "source": "新浪财经",
-              "time": "12月11日"
-            },
-            {
-              "title": "阿莫迪怒批扎克伯格黄仁勋：不懂AI系统本质",
-              "summary": "12月11日消息，Anthropic CEO阿莫迪在CBS《60分钟》专访中直言黄仁勋、扎克伯格等传统科技界人士可能尚未真正理解AI的本质及其安全风险。作为硅谷积极倡导AI安全的代表人物，阿莫迪多次警告能力不断增强的AI系统可能造成灾难性后果，包括超出人类控制范围。",
-              "link": "https://t.cj.sina.com.cn/articles/view/2868676035/aafc85c3020020g2y",
-              "tags": [
-                "AI安全",
-                "观点"
+                "模型安全",
+                "可解释性"
               ],
               "source": "新浪财经",
               "time": "12月11日"
@@ -62,54 +85,66 @@ const DEFAULT_DATA = {
         },
         {
           "name": "Google",
-          "news": []
+          "news": [
+            {
+              "title": "DeepMind发布AlphaFold Kinome，破解细胞信号网络",
+              "summary": "12月11日消息，谷歌DeepMind发布分子生物学模型AlphaFold Kinome，可预测细胞内激酶如何通过磷酸化修饰开关靶标蛋白，从而协调细胞生命决策。该模型基于AlphaFold 3构建，联合EMBL-EBI在AlphaFold数据库公开6个物种超1.5亿条激酶信号预测结果，仅用人类与小鼠数据训练已具备跨物种泛化预测能力。",
+              "link": "https://t.cj.sina.com.cn/articles/view/1642634100/61e89b7404001u9e9",
+              "tags": [
+                "生命科学",
+                "生物模型"
+              ],
+              "source": "新浪财经",
+              "time": "12月11日"
+            },
+            {
+              "title": "Google AI Ultra试点接入OpenClaw等七款第三方工具",
+              "summary": "12月10日消息，Google开始试点让AI Ultra个人订阅者在七款第三方工具中调用Gemini 4等模型，包括OpenClaw、OpenCode和Amp。用户在工具内连接Google账号即可使用专属月度额度，试点持续至2027年1月9日，不额外收费，提供面向复杂任务的Gemini 4 Carbon、偏重速度的Gemini 4 Neon等模型。",
+              "link": "https://news.qq.com/rain/a/20261210A0ASK300",
+              "tags": [
+                "Gemini",
+                "第三方集成"
+              ],
+              "source": "腾讯新闻",
+              "time": "12月10日"
+            }
+          ]
         },
         {
           "name": "xAI",
-          "news": []
+          "news": [
+            {
+              "title": "马斯克：AI数据中心债务危机已经到来",
+              "summary": "12月11日消息，马斯克在社交平台发出警告，直言AI数据中心债务危机已经到来。他表示连现金流充沛的Meta都遭遇债务融资压力，无投资级评级、缺少主业收入的AI企业处境将更艰难。英伟达支持的Nscale就因融资问题暂停美国大型数据中心建设，马斯克预判两百多家新兴云服务商将迎来淘汰整合。",
+              "link": "https://cj.sina.com.cn/articles/view/2258727970/86a1742204002m13o",
+              "tags": [
+                "算力",
+                "债务危机"
+              ],
+              "source": "新浪财经",
+              "time": "12月11日"
+            }
+          ]
         },
         {
           "name": "NVIDIA",
           "news": [
             {
-              "title": "英伟达CFO克雷斯临时CEO11天获2025万美元",
-              "summary": "12月10日消息，担任英伟达CFO长达13年的科莱特·克雷斯因短暂担任临时CEO而获得丰厚薪酬。监管文件显示，克雷斯将获得25万美元现金津贴及目标价值2000万美元的股票奖励，后者两年内按季度归属。在黄仁勋经历下台与回归风波期间，克雷斯担任了11天临时CEO。",
-              "link": "https://stock.10jqka.com.cn/20261210/c682757616.shtml",
+              "title": "英伟达股价跌回黄仁勋复职前，市值降至3万亿美元",
+              "summary": "12月11日消息，英伟达股价创出年内低点，几乎回吐11月23日黄仁勋复职带来的全部上涨，市值回落至近3万亿美元，创18个月低位。公司近期曝出财报内控重大缺陷，正接受美国多部门调查，叠加黄仁勋多次赴国会听证、合作云项目遇融资困境，市场担忧升温，该股较高点已累计大跌约47%。",
+              "link": "https://news.qq.com/rain/a/20261211A0FZ9600",
               "tags": [
-                "高管薪酬",
-                "临时CEO"
+                "股价",
+                "市值"
               ],
-              "source": "同花顺",
-              "time": "12月10日"
-            },
-            {
-              "title": "英伟达拟推只租不卖模式，AI芯片转向出租算力",
-              "summary": "12月10日消息，据The Information报道，英伟达计划调整商业模式，不再向「区域云服务商」直接出售芯片，改为出租算力，意味着从「卖铲子」转向「收租金」。",
-              "link": "https://www.yuntoutiao.com/yuntoutiao/1267.html",
-              "tags": [
-                "商业模式",
-                "算力租赁"
-              ],
-              "source": "云头条",
-              "time": "12月10日"
+              "source": "腾讯新闻",
+              "time": "12月11日"
             }
           ]
         },
         {
           "name": "Meta",
-          "news": [
-            {
-              "title": "Meta发布大脑感知解码器，可还原画面与声音",
-              "summary": "12月10日，Meta AI团队负责人让-雷米·金在X平台宣布推出大脑感知解码器，仅凭功能性磁共振成像（fMRI）数据，就能重建人观看视频时看到的画面、听到的声音及对话内容，让「读心术」照进现实。",
-              "link": "https://cj.sina.com.cn/articles/view/8246239699/1eb83a1d307203z3je",
-              "tags": [
-                "脑机接口",
-                "Meta AI"
-              ],
-              "source": "新浪财经",
-              "time": "12月10日"
-            }
-          ]
+          "news": []
         }
       ]
     },
@@ -119,15 +154,15 @@ const DEFAULT_DATA = {
           "name": "阿里云",
           "news": [
             {
-              "title": "通义千问发布Qwen-SVG，一份代码承载音画文",
-              "summary": "12月10日，通义千问团队发布Qwen-SVG技术，将图像、视频、文字、音频整合到同一份SVG文件中，通过结构化代码实现多模态内容的可解释、可编辑生成。该技术目前仍处于初步探索阶段。",
-              "link": "https://t.cj.sina.com.cn/articles/view/1826017320/6cd6d028020020d7y",
+              "title": "网友共创IP千问大小姐正式入驻千问App",
+              "summary": "12月11日消息，由社区创作者和网友共同塑造的IP形象千问大小姐正式上线阿里千问App，切换主题即可聊天互动。这是首个网友共创IP被官方认领，此前已有大量二创内容在短视频平台走红。不少网友呼吁豆姐、大肥鱼等热门二创AI角色同步入驻，千问官方回复称暂无相关安排。",
+              "link": "https://www.xinhuanet.com/tech/20261211/b5826a6fbdb14fdca3cf470728747e3d/c.html",
               "tags": [
-                "多模态",
-                "SVG"
+                "IP形象",
+                "千问"
               ],
-              "source": "新浪财经",
-              "time": "12月10日"
+              "source": "新华网",
+              "time": "12月11日"
             }
           ]
         },
@@ -137,19 +172,7 @@ const DEFAULT_DATA = {
         },
         {
           "name": "DeepSeek",
-          "news": [
-            {
-              "title": "DeepSeek拟2月初前提交IPO文件，估值2500亿美元",
-              "summary": "12月10日消息，据路透社报道，两名知情人士称DeepSeek正筹备在上海科创板上市，计划明年2月初前递交申请，寻求约2500亿美元的IPO估值。DeepSeek今年10月完成的新一轮融资后估值已超6000亿元人民币，若达到本次目标估值将接近上一轮的三倍。",
-              "link": "https://user.guancha.cn/main/content?id=1787779",
-              "tags": [
-                "IPO",
-                "估值"
-              ],
-              "source": "观察者网",
-              "time": "12月10日"
-            }
-          ]
+          "news": []
         },
         {
           "name": "腾讯",
@@ -157,19 +180,7 @@ const DEFAULT_DATA = {
         },
         {
           "name": "小米",
-          "news": [
-            {
-              "title": "小米AI眼镜Pro发布，售价2799元支持虹膜支付",
-              "summary": "12月10日，小米发布AI眼镜Pro，主打第一人称Vlog拍摄与随身AI入口，搭载1/2.75英寸大底传感器，支持4K全场景录制与眼动追踪，售价2799元，首发国补价2379.15元。雷军介绍其支持金融级虹膜支付，支付宝确认支持AI付功能。",
-              "link": "https://post.smzdm.com/p/arzlqx87/",
-              "tags": [
-                "AI眼镜",
-                "虹膜支付"
-              ],
-              "source": "什么值得买",
-              "time": "12月10日"
-            }
-          ]
+          "news": []
         },
         {
           "name": "智谱AI",
@@ -177,19 +188,7 @@ const DEFAULT_DATA = {
         },
         {
           "name": "月之暗面",
-          "news": [
-            {
-              "title": "Kimi将发首款Flash模型，可用国产芯片推理",
-              "summary": "12月10日消息，据晚点AI报道，多名独立消息人士称月之暗面近期将发布首款Flash模型，已有体验版，并支持在国产芯片上运行推理。Kimi团队希望新模型的速度和成本接近DeepSeek同类模型，同时尽可能保留K3的能力。",
-              "link": "http://finance.sina.com.cn/7x24/2026-12-10/doc-inkcrwsc6056071.shtml",
-              "tags": [
-                "Flash模型",
-                "国产芯片"
-              ],
-              "source": "新浪财经",
-              "time": "12月10日"
-            }
-          ]
+          "news": []
         },
         {
           "name": "华为",
@@ -203,66 +202,82 @@ const DEFAULT_DATA = {
           "name": "其他厂商",
           "cards": [
             {
-              "title": "网易",
+              "title": "闲鱼",
               "news": [
                 {
-                  "title": "网易发布国内首个基于DSH的AI办公产品LobsterAI 3.0",
-                  "summary": "12月10日消息，网易旗下AI办公产品LobsterAI更新至3.0版本，将核心引擎从OpenClaw切换为国产的DeepSeek Harness（DSH），成为国内首个基于DSH的AI办公产品，实现运行速度提升64%、任务交付率提升10.7%、任务Token消耗降低21.8%。",
-                  "link": "https://zhidx.com/p/619108.html",
+                  "title": "闲鱼规范AI商品，禁止境外大模型账号与API交易",
+                  "summary": "12月12日消息，闲鱼发布AI商品治理公告，明确禁止境外大模型账号买卖、API密钥交易、AI越狱工具、深度伪造工具等六类违规商品，违规将面临删帖、封号等处罚。这是二手交易平台对AI相关商品及服务的一次集中规范，重点治理境外大模型账号、Token与API中转交易等灰色地带。",
+                  "link": "https://m.jiemian.com/article/15439315.html",
                   "tags": [
-                    "AI办公",
-                    "DSH"
-                  ],
-                  "source": "智东西",
-                  "time": "12月10日"
-                }
-              ]
-            },
-            {
-              "title": "MiniMax",
-              "news": [
-                {
-                  "title": "MiniMax内部模型MIM开启小范围内测",
-                  "summary": "12月11日，MiniMax内部模型MIM开启小范围内测，向受信任的机构、企业和研究人员开放。内测期间官方将持续迭代模型并完善防护措施。",
-                  "link": "https://www.jiemian.com/article/15435217.html",
-                  "tags": [
-                    "MIM",
-                    "内测"
+                    "平台治理",
+                    "API交易"
                   ],
                   "source": "界面新闻",
+                  "time": "12月12日"
+                }
+              ]
+            },
+            {
+              "title": "B站",
+              "news": [
+                {
+                  "title": "B站治理AI大肥鱼智能体账号，处置400万条评论",
+                  "summary": "12月12日消息，B站公布「AI大肥鱼」智能体账号治理公告，已处置约400万+评论、2万个账号被禁言。平台为相关账号强制标识，对评论实施专属折叠、推荐策略，同时倡议用户文明使用AI智能体账号，避免干扰正常社区交流。",
+                  "link": "https://tech.ifeng.com/c/8ymm2dbt6I9",
+                  "tags": [
+                    "平台治理",
+                    "AI智能体"
+                  ],
+                  "source": "凤凰网",
+                  "time": "12月12日"
+                }
+              ]
+            },
+            {
+              "title": "Magic",
+              "news": [
+                {
+                  "title": "AI公司Magic转向安全对齐研究，裁员约三分之一",
+                  "summary": "12月11日消息，AI公司Magic宣布停止追赶前沿模型能力，将研究重点转向AI对齐与技术安全，并发起名为Longrun的研究计划。据Business Insider报道，Magic已裁减约三分之一员工，为离职者提供六个月补偿。Longrun将组织多个小团队共享算力，并计划与Apollo Research合作。",
+                  "link": "https://www.163.com/dy/article/LDS6IJ2605566WT8.html",
+                  "tags": [
+                    "AI对齐",
+                    "转型"
+                  ],
+                  "source": "网易",
                   "time": "12月11日"
                 }
               ]
             },
             {
-              "title": "三星",
+              "title": "联想",
               "news": [
                 {
-                  "title": "三星与Google合作的Gemini眼镜开始发售",
-                  "summary": "12月11日消息，三星与Google合作的Gemini智能眼镜开始发售，售价395美元起，谷歌联手三星挑战Meta，将Gemini大模型生态渗入消费电子。",
-                  "link": "http://beta.zhitongcaijing.com/content/detail/1536422.html",
+                  "title": "摩托罗拉带摄像头耳夹式耳机曝光，为联想AI助手打造",
+                  "summary": "12月11日消息，外媒曝光摩托罗拉下一代耳夹式耳机，耳机上搭载摄像头，报道称很可能是为联想AI助手Qira打造，让AI陪用户看世界。更多细节预计在2027年1月6日的CES 2027联想科技创新大会上公布，外媒猜测新品命名为Moto Buds Loop 27。",
+                  "link": "https://news.qq.com/rain/a/20261211A0GHZ300",
+                  "tags": [
+                    "AI硬件",
+                    "耳机"
+                  ],
+                  "source": "腾讯新闻",
+                  "time": "12月11日"
+                }
+              ]
+            },
+            {
+              "title": "雷鸟创新",
+              "news": [
+                {
+                  "title": "雷鸟iO+ AI智能眼镜亮相，首发第四代彩色光学系统",
+                  "summary": "12月11日消息，雷鸟iO+ AI智能眼镜在技术发布会上亮相，首发第四代彩色光学系统，整机45克，可选星云、摩卡两款配色。产品支持双目全彩、单目全彩快速切换，搭载行为预测引擎，可及时以卡片形式推送航班、打车等信息，将于春季正式发布。",
+                  "link": "https://www.163.com/dy/article/LDT7974K0511D2O8.html",
                   "tags": [
                     "AI眼镜",
-                    "Gemini"
+                    "光学系统"
                   ],
-                  "source": "智通财经",
+                  "source": "网易",
                   "time": "12月11日"
-                }
-              ]
-            },
-            {
-              "title": "亚马逊",
-              "news": [
-                {
-                  "title": "亚马逊确认明年发布智能体硬件，Alexa移动设备或落地",
-                  "summary": "12月10日消息，亚马逊设备与Alexa部门负责人帕诺斯·帕奈透露，公司计划从2027年起推出由Alexa+驱动的新款移动设备，具备AI推理和任务执行能力，未来还可能推出新款智能眼镜。此前亚马逊FirePhone项目曾失败。",
-                  "link": "https://m.ebrun.com/728315.html",
-                  "tags": [
-                    "Alexa",
-                    "移动设备"
-                  ],
-                  "source": "亿邦动力",
-                  "time": "12月10日"
                 }
               ]
             }
@@ -270,7 +285,24 @@ const DEFAULT_DATA = {
         },
         {
           "name": "自动驾驶",
-          "cards": []
+          "cards": [
+            {
+              "title": "大众汽车",
+              "news": [
+                {
+                  "title": "大众官宣自研车载芯片Lambda 51°，主攻智驾与AI",
+                  "summary": "12月11日消息，大众汽车集团宣布计划与多家国际技术合作伙伴联合开发汽车芯片系列「Lambda 51°」，用于高级驾驶辅助系统、车载信息娱乐、远程通信及人工智能等领域，首批搭载车型预计2030年代上半年推出。大众计划将德累斯顿透明工厂打造为集团半导体创新中心，负责芯片研发及原型设计。",
+                  "link": "https://t.cj.sina.com.cn/articles/view/1642634100/61e89b7404001u9dc",
+                  "tags": [
+                    "车载芯片",
+                    "自动驾驶"
+                  ],
+                  "source": "新浪财经",
+                  "time": "12月11日"
+                }
+              ]
+            }
+          ]
         },
         {
           "name": "具身智能",
@@ -284,18 +316,18 @@ const DEFAULT_DATA = {
           "name": "投资资讯",
           "cards": [
             {
-              "title": "Nscale",
+              "title": "长缨超存",
               "news": [
                 {
-                  "title": "Nscale暂停建设为Anthropic提供算力的数据中心",
-                  "summary": "12月10日消息，Nscale Plc正在暂停西弗吉尼亚州一个将为Anthropic PBC提供支持的关键数据中心项目。这家总部位于伦敦的公司称正有序缩减Monarch算力园项目施工，预计暂时停工以待解决融资问题，预计2027年第一季度完成融资。由于与英伟达的关键信贷支持安排迟迟未落实，该公司陷入资金紧张困境。",
-                  "link": "https://www.cls.cn/detail/2558037",
+                  "title": "二维存储企业长缨超存完成近亿元天使轮融资",
+                  "summary": "12月11日消息，二维存储平台企业长缨超存完成近亿元天使轮融资，由某顶级机构领投，石溪资本、联想创投、复容投资跟投，融资资金将主要用于技术研发及量产迭代。该公司用二维半导体材料重新设计存储单元，属于AI芯片上游存储赛道的新兴力量。",
+                  "link": "https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkcufxp6333968.shtml",
                   "tags": [
-                    "数据中心",
+                    "存储芯片",
                     "融资"
                   ],
-                  "source": "财联社",
-                  "time": "12月10日"
+                  "source": "新浪财经",
+                  "time": "12月11日"
                 }
               ]
             }
@@ -305,50 +337,50 @@ const DEFAULT_DATA = {
           "name": "行业趋势&观点",
           "cards": [
             {
-              "title": "中央经济工作会议",
+              "title": "Implan",
               "news": [
                 {
-                  "title": "中央经济工作会议：深入推进人工智能+行动",
-                  "summary": "12月9日至10日，中央经济工作会议在北京举行。会议在部署明年经济工作时提出，要因地制宜发展新质生产力，加快建设现代化产业体系，推动科技创新和产业创新深度融合，深入推进「人工智能+」行动。",
-                  "link": "https://www.gov.cn/zhengce/202512/content_7052459.htm",
+                  "title": "报告称AI致初级岗位流失，美国经济年损110亿美元",
+                  "summary": "12月12日消息，经济分析公司Implan发布报告指出，人工智能挤压初级岗位机会，应届毕业生正面临更艰难的就业环境，收入走低、消费能力下降。Implan测算，这类岗位流失每年可能造成美国GDP损失约110亿美元。负责测算的经济学家表示，经济正在发生结构性转变，目前还看不到全部影响。",
+                  "link": "https://cj.sina.com.cn/articles/view/4002442739/ee906df307201bp1n?from=finance",
                   "tags": [
-                    "政策",
-                    "人工智能+"
+                    "就业",
+                    "经济影响"
                   ],
-                  "source": "中国政府网",
-                  "time": "12月10日"
+                  "source": "新浪财经",
+                  "time": "12月12日"
                 }
               ]
             },
             {
-              "title": "王兴兴（宇树科技CEO）",
+              "title": "香港特区政府",
               "news": [
                 {
-                  "title": "王兴兴：看好太空算力，让人类变成星际文明",
-                  "summary": "12月10日，宇树科技创始人王兴兴在杭州国际人工智能开放创新会议上表示，个人非常看好太空算力，它解决的问题不只是算力本身，最大意义在于能让人类文明真正变成星际文明。王兴兴相信未来几年人类真的可以发射一台纯粹用于算力的火箭飞出太阳系。",
-                  "link": "https://www.nbd.com.cn/articles/2026-12-10/4674496.html",
+                  "title": "香港明年将推AI技能提升计划，雇员再培训局更名",
+                  "summary": "12月11日消息，香港特区政府刊登《2026年雇员再培训（修订）条例》，将于2027年4月1日生效，雇员再培训局更名为技能提升局，并在同月推出为期18个月的AI技能提升计划，包括针对职场应用的免费全民网上课程，修读完毕者可免费选修进阶课程。",
+                  "link": "https://egs.stcn.com/news/detail/2372586.html",
                   "tags": [
-                    "太空算力",
-                    "观点"
+                    "AI培训",
+                    "政策"
                   ],
-                  "source": "每日经济新闻",
-                  "time": "12月10日"
+                  "source": "证券时报",
+                  "time": "12月11日"
                 }
               ]
             },
             {
-              "title": "澳大利亚新州教育部",
+              "title": "央视",
               "news": [
                 {
-                  "title": "澳大利亚新州公立中小学将禁用AI眼镜",
-                  "summary": "12月9日消息，澳大利亚新南威尔士州教育部宣布，自2027年2月新学年起，该州公立中小学将禁止使用AI眼镜，禁用场景包含学校举办的各类活动，因医疗或残障原因需要使用的人员可获豁免，此举旨在减少学习分心并防范校内偷拍。",
-                  "link": "http://www.xinhuanet.com/20261210/80ae5e1f7f0e42ba98c1d79a16389ffb/c.html",
+                  "title": "央视曝光AI短剧课程骗局，声称零基础高收入退款无门",
+                  "summary": "12月11日消息，据央视中国之声报道，国内短视频平台上大量「零基础学AI短剧」「包接单」「高收入」培训广告存在虚假宣传，多名消费者缴费后出现课程听不懂、老师失联、赚钱承诺落空等问题，部分学员还被要求支付工具费、授权费，提出退课还要面对分期缴费的催收。",
+                  "link": "https://news.china.com/socialgd/10000169/20261211/50030650.html",
                   "tags": [
-                    "AI眼镜",
-                    "教育监管"
+                    "培训骗局",
+                    "消费者权益"
                   ],
-                  "source": "新华网",
-                  "time": "12月9日"
+                  "source": "中华网",
+                  "time": "12月11日"
                 }
               ]
             }
@@ -467,108 +499,108 @@ const DEFAULT_DATA = {
         },
         {
           "name": "OpenRouter",
-          "date": "2026-12-06",
+          "date": "2026-12-12",
           "link": "https://openrouter.ai/rankings",
           "rankings": [
             {
               "model": "DeepSeek V4.1 Flash 1017 (deepseek)",
-              "score": "85.9T tokens",
-              "change": "↓14%"
-            },
-            {
-              "model": "DeepSeek V4.1 Flash (deepseek)",
-              "score": "13.3T tokens",
-              "change": "↓1%"
+              "score": "79.3T tokens",
+              "change": "↓19%"
             },
             {
               "model": "GLM 5.3 Flash (z-ai)",
-              "score": "12T tokens",
-              "change": "↑0%"
+              "score": "14.4T tokens",
+              "change": "↑17%"
             },
             {
-              "model": "Hy4 flash * (tencent)",
-              "score": "10.7T tokens",
-              "change": "↓60%"
+              "model": "DeepSeek V4.1 Flash (deepseek)",
+              "score": "12.6T tokens",
+              "change": "↓6%"
             },
             {
               "model": "Claude Opus 5.5 (anthropic)",
-              "score": "9.21T tokens",
-              "change": "↑40%"
+              "score": "11.8T tokens",
+              "change": "↑37%"
             },
             {
-              "model": "GPT-6 Luna (openai)",
-              "score": "7.42T tokens",
-              "change": "↑0%"
+              "model": "Muse Ember 1.1 (free) (meta)",
+              "score": "11T tokens",
+              "change": "—"
             },
             {
               "model": "Kimi K3.1 Pro (moonshotai)",
-              "score": "4.78T tokens",
-              "change": "↑2%"
+              "score": "8.43T tokens",
+              "change": "↑74%"
+            },
+            {
+              "model": "GPT-6 Luna (openai)",
+              "score": "8.13T tokens",
+              "change": "↑10%"
+            },
+            {
+              "model": "Hy4 flash (tencent)",
+              "score": "7.32T tokens",
+              "change": "↓40%"
             },
             {
               "model": "MiniMax M3.1 Flash (minimax)",
-              "score": "4.76T tokens",
-              "change": "↑0%"
+              "score": "4.43T tokens",
+              "change": "↓6%"
+            },
+            {
+              "model": "Amazon Ergo (amazon)",
+              "score": "3.96T tokens",
+              "change": "↑116%"
             },
             {
               "model": "Nemotron 3 Ultra (free) (nvidia)",
-              "score": "4.63T tokens",
+              "score": "3.95T tokens",
+              "change": "↓15%"
+            },
+            {
+              "model": "Claude Haiku 5.5 (anthropic)",
+              "score": "3.53T tokens",
+              "change": "↑8%"
+            },
+            {
+              "model": "Gemini 4 Neon (google)",
+              "score": "3.36T tokens",
+              "change": "↓16%"
+            },
+            {
+              "model": "Claude Sonnet 5.5 (anthropic)",
+              "score": "3.25T tokens",
+              "change": "↑5%"
+            },
+            {
+              "model": "Muse Spark 1.3 Contributor (meta)",
+              "score": "3.25T tokens",
+              "change": "↓4%"
+            },
+            {
+              "model": "Jev 1.13 (typesafe)",
+              "score": "2.99T tokens",
+              "change": "↑2%"
+            },
+            {
+              "model": "Jev 1.14 (typesafe)",
+              "score": "2.96T tokens",
               "change": "↑7%"
             },
             {
               "model": "GLM 5.3 (z-ai)",
-              "score": "3.99T tokens",
-              "change": "↓9%"
-            },
-            {
-              "model": "Gemini 4 Neon (google)",
-              "score": "3.62T tokens",
-              "change": "↑15%"
-            },
-            {
-              "model": "Muse Spark 1.3 Contributor (meta)",
-              "score": "3.39T tokens",
-              "change": "↓2%"
-            },
-            {
-              "model": "Claude Haiku 5.5 (anthropic)",
-              "score": "3.32T tokens",
-              "change": "↑7%"
-            },
-            {
-              "model": "Claude Sonnet 5.5 (anthropic)",
-              "score": "3.08T tokens",
-              "change": "↑18%"
-            },
-            {
-              "model": "ERNIE-5.5-Flash-Preview (free) (baidu)",
-              "score": "3T tokens",
-              "change": "↑1%"
-            },
-            {
-              "model": "Jev 1.13 (typesafe)",
-              "score": "2.93T tokens",
-              "change": "↓16%"
-            },
-            {
-              "model": "Nemotron 3.5 Super VL (free) (nvidia)",
-              "score": "2.93T tokens",
-              "change": "↑14%"
-            },
-            {
-              "model": "Jev 1.14 (typesafe)",
-              "score": "2.82T tokens",
-              "change": "↑9%"
+              "score": "2.83T tokens",
+              "change": "↓30%"
             },
             {
               "model": "GPT-6.2 Sol (openai)",
-              "score": "2.48T tokens",
-              "change": "↑69%"
+              "score": "2.77T tokens",
+              "change": "↑19%"
             },
             {
-              "model": "DeepSeek V4 Flash 0731 (deepseek)",
-              "score": "2.41T tokens",
-              "change": "↓13%"
+              "model": "Nemotron 3.5 Super VL (free) (nvidia)",
+              "score": "2.46T tokens",
+              "change": "↓14%"
             }
           ]
         },
