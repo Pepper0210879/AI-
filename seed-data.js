@@ -152394,6 +152394,1227 @@ window.__SEED_CONFIRMED = {
       }
     }
   },
+  "2026-12-19": {
+    "date": "2026-12-19",
+    "sections": {
+      "overseas": {
+        "vendors": [
+          {
+            "name": "OpenAI",
+            "news": [
+              {
+                "title": "OpenAI 推出 GPT-Live-1.2 语音模型，原生支持全双工视频",
+                "summary": "当地时间12月18日，OpenAI 正式推出语音模型 GPT-Live-1.2，原生支持全双工视频，可同时听、说、看，并新增 15 种可选语音。该模型已成为 ChatGPT Plus、Pro、Business 和 Enterprise 用户的默认语音模型，在 iOS 和 Android 上提供实时视频与屏幕共享，也可通过 API 供开发者构建实时视听 AI 智能体。",
+                "link": "https://www.ithome.com/1/044/346.htm",
+                "tags": [
+                  "语音模型",
+                  "多模态",
+                  "实时视频"
+                ],
+                "source": "IT之家",
+                "time": "当地时间12月18日"
+              }
+            ]
+          },
+          {
+            "name": "Anthropic",
+            "news": [
+              {
+                "title": "Anthropic 市值突破 2 万亿美元，跻身全球第七",
+                "summary": "12月19日，AI 公司 Anthropic 股价单日大涨约 12.78%，总市值达 2.03 万亿美元，上市仅一个月便首次跨过 2 万亿美元门槛，超越 Meta、博通与台积电，跻身全球市值第七大上市公司，并将于下周正式加入纳斯达克100指数。",
+                "link": "https://tv.cctv.com/2026/12/19/VIDEci99ScEKpXM1s8gKGHZu261219.shtml",
+                "tags": [
+                  "市值",
+                  "股价"
+                ],
+                "source": "央视财经",
+                "time": "12月19日"
+              }
+            ]
+          },
+          {
+            "name": "Google",
+            "news": [
+              {
+                "title": "谷歌发布新一代模型 Gemini Helium",
+                "summary": "当地时间12月18日，谷歌正式推出 Gemini Helium，替代上一代轻量化 Hydrogen 模型，兼顾高性能、低延迟与成本控制，支持 100 万 token 上下文窗口，输出 token 消耗较前代减少 40% 以上。它已在 Gemini API、Google AI Studio、Antigravity 等平台全面上线。",
+                "link": "https://www.jiemian.com/article/15465638.html",
+                "tags": [
+                  "代码模型",
+                  "端到端"
+                ],
+                "source": "界面新闻",
+                "time": "当地时间12月18日"
+              }
+            ]
+          },
+          {
+            "name": "xAI",
+            "news": []
+          },
+          {
+            "name": "NVIDIA",
+            "news": []
+          },
+          {
+            "name": "Meta",
+            "news": [
+              {
+                "title": "Meta 拟明年上半年推出企业版 Muse AI 助手",
+                "summary": "12月18日消息，据内部备忘录显示，Meta 计划明年上半年推出面向大型企业的 Muse AI 助手，相关计划还包括拓展 WhatsApp 的产品和服务、推出新的 AI 设备，以及发布一款性能足以比肩行业领先竞品的 AI 模型。备忘录未说明企业版 Muse 的具体功能和销售方式。",
+                "link": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenrsy6264206.d.html",
+                "tags": [
+                  "企业AI",
+                  "智能助手"
+                ],
+                "source": "新浪财经",
+                "time": "12月18日消息"
+              }
+            ]
+          }
+        ]
+      },
+      "domestic": {
+        "vendors": [
+          {
+            "name": "阿里云",
+            "news": []
+          },
+          {
+            "name": "火山引擎",
+            "news": []
+          },
+          {
+            "name": "DeepSeek",
+            "news": []
+          },
+          {
+            "name": "腾讯",
+            "news": []
+          },
+          {
+            "name": "小米",
+            "news": []
+          },
+          {
+            "name": "智谱AI",
+            "news": []
+          },
+          {
+            "name": "月之暗面",
+            "news": []
+          },
+          {
+            "name": "华为",
+            "news": [
+              {
+                "title": "B站基于华为昇腾 NPU 完成 IndexTTS 2.5 原生训练",
+                "summary": "12月18日消息，B站基于华为昇腾 NPU 完成自研多语言情感语音模型 IndexTTS 2.5 的原生训练，其自回归基座模型的训练链路覆盖数据预处理与大规模训练各环节，均基于昇腾 AI 基础软硬件平台完成。",
+                "link": "https://tech.ifeng.com/c/8yxxqMImPAR",
+                "tags": [
+                  "昇腾",
+                  "语音模型",
+                  "训练"
+                ],
+                "source": "凤凰网",
+                "time": "12月18日消息"
+              }
+            ]
+          }
+        ]
+      },
+      "other": {
+        "categories": [
+          {
+            "name": "其他厂商",
+            "cards": [
+              {
+                "title": "米哈游",
+                "news": [
+                  {
+                    "title": "米哈游\"无用\"AI 大模型官网完成备案",
+                    "summary": "12月18日消息，工信部 ICP 备案系统公示显示，米哈游旗下域名已于 12 月 16 日通过审核，指向自研 AI 大模型\"无用\"的官方网站。此前\"无用\"大模型已于今年 5 月完成生成式 AI 服务备案，米哈游联合创始人刘伟曾表示未来三年计划在 AI 领域最多投入 1000 亿元。",
+                    "link": "https://app.myzaker.com/news/article.php?v=1.0&pk=6b24eea2b15ec0514f34100a",
+                    "tags": [
+                      "大模型",
+                      "备案"
+                    ],
+                    "source": "ZAKER新闻",
+                    "time": "12月18日消息"
+                  }
+                ]
+              },
+              {
+                "title": "Robinhood",
+                "news": [
+                  {
+                    "title": "Robinhood 开放智能体交易，接入 ChatGPT、Muse、Grok Bot",
+                    "summary": "12月19日消息，美国券商 Robinhood 正式扩展智能体交易功能，向约 3000 万美国客户开放通过 ChatGPT、Meta Muse 及 xAI Grok Bot 进行金融交易。其中 ChatGPT 和 Muse 交易需人工逐笔确认，Grok Bot 用户可选择关闭审批全自动下单，自初期测试以来已有超 25 万客户开通。",
+                    "link": "https://m.ithome.com/html/1044716.htm",
+                    "tags": [
+                      "智能体交易",
+                      "金融"
+                    ],
+                    "source": "IT之家",
+                    "time": "12月19日消息"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "自动驾驶",
+            "cards": [
+              {
+                "title": "小鹏",
+                "news": [
+                  {
+                    "title": "消息称小鹏拆分图灵芯片成立独立公司极睿智芯",
+                    "summary": "12月18日消息，小鹏汽车正将其自研图灵芯片拆分并计划引入外部融资，目前该业务已有公司实体，名为极睿智芯。小鹏总裁顾宏地此前表示在售车型都已搭载图灵芯片，公司还打算把这项技术对外供给汽车、机器人行业的同行。",
+                    "link": "https://cj.sina.com.cn/articles/view/9175295289/222e3e53907201tjx2",
+                    "tags": [
+                      "智驾芯片",
+                      "拆分"
+                    ],
+                    "source": "新浪财经",
+                    "time": "12月18日消息"
+                  }
+                ]
+              },
+              {
+                "title": "地平线",
+                "news": [
+                  {
+                    "title": "地平线余凯：智驾行业过度营销算力正在透支用户信任",
+                    "summary": "12月18日，在地平线技术生态大会上，地平线创始人兼 CEO 余凯提出，智驾行业过度营销算力现象正在透支用户信任，呼吁算力回归真实。据其披露，35% 用户遇到智驾宣传与实际不符，46% 用户把过度营销列为不信任智驾的原因。",
+                    "link": "https://www.bitauto.com/article/1003115573099/",
+                    "tags": [
+                      "智驾",
+                      "算力",
+                      "营销"
+                    ],
+                    "source": "易车",
+                    "time": "12月18日"
+                  }
+                ]
+              },
+              {
+                "title": "奔驰",
+                "news": [
+                  {
+                    "title": "新一代奔驰 S 级上市，搭载 Momenta R7 世界模型",
+                    "summary": "12月18日消息，新一代梅赛德斯-奔驰 S 级正式上市，售价 101.60 万至 120.50 万元。新车标配城区加高速领航辅助，交付即搭载 Momenta R7 世界模型，配备 254 TOPS 英伟达 Orin-X 芯片；座舱依托豆包 AI 大模型，奔驰虚拟助手升级为专属 AI 管家。",
+                    "link": "https://www.sina.cn/gc/article/nkestks4062370.html",
+                    "tags": [
+                      "智驾",
+                      "世界模型"
+                    ],
+                    "source": "新浪新闻",
+                    "time": "12月18日消息"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "具身智能",
+            "cards": [
+              {
+                "title": "小鹏",
+                "news": [
+                  {
+                    "title": "小鹏灵巧手及机器人专利获授权",
+                    "summary": "12月18日消息，小鹏汽车申请的\"灵巧手及机器人\"发明专利获授权，该专利通过在手掌基座设置旋转驱动机构，可直接带动手指组件运动，并同时连接小拇指和无名指的连接架，提升对两根手指远端指节的控制能力，增强灵巧手的整体抓握能力。",
+                    "link": "https://cj.sina.com.cn/articles/view/7317133861/1b4229a2502001jxvq",
+                    "tags": [
+                      "灵巧手",
+                      "专利"
+                    ],
+                    "source": "新浪财经",
+                    "time": "12月18日消息"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "AI出海",
+            "cards": []
+          },
+          {
+            "name": "投资资讯",
+            "cards": []
+          },
+          {
+            "name": "行业趋势&观点",
+            "cards": [
+              {
+                "title": "美国商务部",
+                "news": [
+                  {
+                    "title": "美国将 47 家实体列入贸易黑名单，剑指 AI 芯片转运网络",
+                    "summary": "当地时间12月18日，美国商务部工业与安全局发布最终规则，以国家安全和先进计算产品转移风险为由，将横跨 12 个国家和地区的 47 家实体列入出口管制实体清单，其中 43 家直指先进 AI 芯片、高性能服务器及算力资源的转运网络，含 3 家中国企业。",
+                    "link": "https://caifuhao.eastmoney.com/news/20261219161922310249210",
+                    "tags": [
+                      "出口管制",
+                      "AI芯片"
+                    ],
+                    "source": "东方财富",
+                    "time": "当地时间12月18日"
+                  }
+                ]
+              },
+              {
+                "title": "《科学》杂志",
+                "news": [
+                  {
+                    "title": "AI 对数学研究的影响被《科学》评为年度头号突破",
+                    "summary": "12月17日，美国《科学》杂志公布 2026 年度十大科学突破，人工智能对数学研究的变革性影响获评年度头号突破。《科学》认为，今年以来 AI 已进入数学研究前沿，并在短时间内接连推动长期研究难题取得重要成果。",
+                    "link": "http://www.xinhuanet.com/20261218/d90c5ba6892e45cb9159669351d8f767/c.html",
+                    "tags": [
+                      "AI数学",
+                      "年度突破"
+                    ],
+                    "source": "新华网",
+                    "time": "12月17日"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "ranking": {
+        "platforms": [
+          {
+            "name": "LMArena",
+            "date": "2026-09-13",
+            "link": "https://lmarena.ai/leaderboard/text",
+            "rankings": [
+              {
+                "model": "claude-fable-5",
+                "score": "1506",
+                "change": "±5"
+              },
+              {
+                "model": "claude-opus-4-6-high",
+                "score": "1505",
+                "change": "±4"
+              },
+              {
+                "model": "claude-opus-4-7-high",
+                "score": "1502",
+                "change": "±4"
+              },
+              {
+                "model": "muse-spark-1.2 (xHigh)",
+                "score": "1500",
+                "change": "±11"
+              },
+              {
+                "model": "claude-fable-5.1-max",
+                "score": "1498",
+                "change": "±8"
+              },
+              {
+                "model": "claude-opus-4-6",
+                "score": "1497",
+                "change": "±3"
+              },
+              {
+                "model": "claude-opus-4-7",
+                "score": "1494",
+                "change": "±4"
+              },
+              {
+                "model": "muse-spark-1.3-max",
+                "score": "1493",
+                "change": "±9"
+              },
+              {
+                "model": "gemini-3.8-flash-high",
+                "score": "1493",
+                "change": "±9"
+              },
+              {
+                "model": "claude-opus-5-high",
+                "score": "1493",
+                "change": "±4"
+              },
+              {
+                "model": "muse-spark-1.1",
+                "score": "1493",
+                "change": "±5"
+              },
+              {
+                "model": "gemini-3.7-flash-high",
+                "score": "1490",
+                "change": "±8"
+              },
+              {
+                "model": "muse-spark",
+                "score": "1488",
+                "change": "±6"
+              },
+              {
+                "model": "claude-opus-5-max",
+                "score": "1487",
+                "change": "±5"
+              },
+              {
+                "model": "gemini-3.1-pro-preview",
+                "score": "1487",
+                "change": "±3"
+              },
+              {
+                "model": "gemini-3-pro",
+                "score": "1485",
+                "change": "±4"
+              },
+              {
+                "model": "kimi-k3-max",
+                "score": "1485",
+                "change": "±5"
+              },
+              {
+                "model": "gpt-5.6-sol-xhigh",
+                "score": "1483",
+                "change": "±5"
+              },
+              {
+                "model": "glm-5.3-max",
+                "score": "1483",
+                "change": "±6"
+              },
+              {
+                "model": "gpt-5.5-high",
+                "score": "1482",
+                "change": "±4"
+              }
+            ]
+          },
+          {
+            "name": "OpenRouter",
+            "date": "2026-12-17",
+            "link": "https://openrouter.ai/rankings",
+            "rankings": [
+              {
+                "model": "DeepSeek V4.1 Flash 1017 (deepseek)",
+                "score": "75T tokens",
+                "change": "↑7%"
+              },
+              {
+                "model": "DeepSeek V4.1 Flash 1214 (deepseek)",
+                "score": "63.6T tokens",
+                "change": "—"
+              },
+              {
+                "model": "Muse Ember 1.1 (free) (meta)",
+                "score": "19.8T tokens",
+                "change": "↑365%"
+              },
+              {
+                "model": "DeepSeek V4.1 Flash (deepseek)",
+                "score": "12T tokens",
+                "change": "↓4%"
+              },
+              {
+                "model": "GLM 5.3 Flash (z-ai)",
+                "score": "11.7T tokens",
+                "change": "↓15%"
+              },
+              {
+                "model": "Claude Opus 5.5 (anthropic)",
+                "score": "9.67T tokens",
+                "change": "↓13%"
+              },
+              {
+                "model": "GPT-6 Luna (openai)",
+                "score": "8.69T tokens",
+                "change": "↑8%"
+              },
+              {
+                "model": "Hy4 flash (tencent)",
+                "score": "6.4T tokens",
+                "change": "↓15%"
+              },
+              {
+                "model": "Kimi K3.1 Pro (moonshotai)",
+                "score": "5.9T tokens",
+                "change": "↓20%"
+              },
+              {
+                "model": "Jev 1.13 (typesafe)",
+                "score": "4.36T tokens",
+                "change": "↑39%"
+              },
+              {
+                "model": "MiniMax M3.1 Flash (minimax)",
+                "score": "3.54T tokens",
+                "change": "↓21%"
+              },
+              {
+                "model": "Nemotron 3 Ultra (free) (nvidia)",
+                "score": "3.46T tokens",
+                "change": "↓20%"
+              },
+              {
+                "model": "Claude Sonnet 5.5 (anthropic)",
+                "score": "3.39T tokens",
+                "change": "↑9%"
+              },
+              {
+                "model": "GLM 5.4 (z-ai)",
+                "score": "3.35T tokens",
+                "change": "↑43%"
+              },
+              {
+                "model": "Claude Haiku 5.5 (anthropic)",
+                "score": "3.33T tokens",
+                "change": "↓7%"
+              },
+              {
+                "model": "Gemini 4 Neon (google)",
+                "score": "3.19T tokens",
+                "change": "↓3%"
+              },
+              {
+                "model": "Jev 1.14 (typesafe)",
+                "score": "3.01T tokens",
+                "change": "↑4%"
+              },
+              {
+                "model": "Nemotron 3.5 Super VL (free) (nvidia)",
+                "score": "2.62T tokens",
+                "change": "↓5%"
+              },
+              {
+                "model": "GPT-6.2 Sol (openai)",
+                "score": "2.62T tokens",
+                "change": "↓8%"
+              },
+              {
+                "model": "GLM 5.3 (z-ai)",
+                "score": "2.43T tokens",
+                "change": "↓22%"
+              }
+            ]
+          },
+          {
+            "name": "Product Hunt",
+            "date": "2026-09-16",
+            "link": "https://www.producthunt.com/",
+            "rankings": [
+              {
+                "name": "Weave Router 2.0",
+                "category": "Open Source",
+                "rank": 1,
+                "link": "https://weaverouter.com"
+              },
+              {
+                "name": "Appwrite 2.0",
+                "category": "Open Source",
+                "rank": 2,
+                "link": "https://appwrite.io"
+              },
+              {
+                "name": "Gemini 3.8 & 3.8 Live Extended Thinking",
+                "category": "Bots",
+                "rank": 3,
+                "link": "https://gemini.google.com"
+              },
+              {
+                "name": "Toki Coordination",
+                "category": "Productivity",
+                "rank": 4,
+                "link": "https://toki.co"
+              },
+              {
+                "name": "CAT ME app",
+                "category": "Cats",
+                "rank": 5,
+                "link": "https://catme.app"
+              },
+              {
+                "name": "Expand Board for macOS",
+                "category": "Mac",
+                "rank": 6,
+                "link": "https://expandboard.app"
+              },
+              {
+                "name": "Thread",
+                "category": "Android",
+                "rank": 7,
+                "link": "https://thread.so"
+              },
+              {
+                "name": "Fide Island",
+                "category": "Mac",
+                "rank": 8,
+                "link": "https://fide.is"
+              },
+              {
+                "name": "Twigg",
+                "category": "API",
+                "rank": 9,
+                "link": "https://twigg.ai"
+              },
+              {
+                "name": "Viktor.com",
+                "category": "Productivity",
+                "rank": 0,
+                "link": "https://viktor.com"
+              },
+              {
+                "name": "ZeroClick",
+                "category": "Payments",
+                "rank": 10,
+                "link": "https://zeroclick.ai"
+              },
+              {
+                "name": "Jottoo",
+                "category": "Productivity",
+                "rank": 11,
+                "link": "https://jottoo.ai"
+              },
+              {
+                "name": "flat.social",
+                "category": "Events",
+                "rank": 12,
+                "link": "https://flat.social"
+              },
+              {
+                "name": "Project Feed",
+                "category": "Design Tools",
+                "rank": 13,
+                "link": "https://projectfeed.co"
+              },
+              {
+                "name": "Convo",
+                "category": "Sales",
+                "rank": 14,
+                "link": "https://convo.ai"
+              },
+              {
+                "name": "LM-Kit One",
+                "category": "API",
+                "rank": 0,
+                "link": "https://lm-kit.com"
+              },
+              {
+                "name": "PeakHour 6",
+                "category": "Mac",
+                "rank": 15,
+                "link": "https://peakhour.app"
+              },
+              {
+                "name": "CreatorHat",
+                "category": "Safari Extensions",
+                "rank": 16,
+                "link": "https://creatorhat.com"
+              },
+              {
+                "name": "PhraseVault 3.0",
+                "category": "Mac",
+                "rank": 17,
+                "link": "https://phrasevault.app"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "2026-12-20": {
+    "date": "2026-12-20",
+    "sections": {
+      "overseas": {
+        "vendors": [
+          {
+            "name": "OpenAI",
+            "news": [
+              {
+                "title": "OpenAI 联手 Etched，AI 数小时为陌生芯片开发推理软件",
+                "summary": "12月20日消息，OpenAI 与 AI 芯片公司 Etched 展开合作，验证 AI 模型针对陌生芯片架构开发及优化推理软件的能力。相关实验显示，AI 能在数小时内完成针对新硬件架构的推理软件开发和性能优化，为 DeepSeek、Kimi 等模型提速。若得到确认，意味着 AI Coding 正从通用软件扩展至硬件底层开发。",
+                "link": "https://news.17173.com/content/12192026/133058814.shtml",
+                "tags": [
+                  "AI芯片",
+                  "推理软件"
+                ],
+                "source": "17173",
+                "time": "12月20日消息"
+              },
+              {
+                "title": "美国《新闻周刊》起诉 OpenAI 擅用文章训练 ChatGPT",
+                "summary": "当地时间12月18日，美国《新闻周刊》在曼哈顿联邦法院对 OpenAI 提起拟议集体诉讼，指控其未经授权使用数万篇新闻作品训练 ChatGPT，每篇最高索赔 15 万美元。这是首起由新闻机构针对 AI 训练提起的集体诉讼。OpenAI 回应称其模型使用公开数据训练，符合合理使用原则。",
+                "link": "https://news.17173.com/content/12202026/083216294.shtml",
+                "tags": [
+                  "版权诉讼",
+                  "训练数据"
+                ],
+                "source": "17173",
+                "time": "当地时间12月18日"
+              }
+            ]
+          },
+          {
+            "name": "Anthropic",
+            "news": [
+              {
+                "title": "Anthropic 进一步扩大 Claude 安全限制措施",
+                "summary": "当地时间12月19日，Anthropic 联合创始人兼负责任扩展官 Sam McCandlish 发表署名文章，宣布进一步扩大对 Claude 的安全限制：从下一代 Opus 模型开始，禁止用户利用自家模型开展大模型预训练研究，触发限制时系统会自动切换至更早版本模型。此举引发马斯克等广泛讨论。",
+                "link": "https://www.chinastarmarket.cn/detail/2566735",
+                "tags": [
+                  "安全政策",
+                  "预训练",
+                  "限制"
+                ],
+                "source": "财联社",
+                "time": "当地时间12月19日"
+              }
+            ]
+          },
+          {
+            "name": "Google",
+            "news": [
+              {
+                "title": "DeepMind 可解释性负责人 Neel Nanda 辞职，警告\"AI 切尔诺贝利\"",
+                "summary": "当地时间12月18日，Google DeepMind 机械可解释性团队研究员 Neel Nanda 宣布离职，加入非营利机构 METR。他在接受《卫报》采访时表示，AI 研发速度正在超过研究人员理解和监测模型的能力，安全措施没有跟上，将失去控制的可能性称为\"AI 切尔诺贝利\"，呼吁行业放慢推进速度。",
+                "link": "http://c.sina.com.cn/article/8300672153/sfzzf88fiqo",
+                "tags": [
+                  "AI安全",
+                  "可解释性",
+                  "离职"
+                ],
+                "source": "新浪财经",
+                "time": "当地时间12月18日"
+              }
+            ]
+          },
+          {
+            "name": "xAI",
+            "news": []
+          },
+          {
+            "name": "NVIDIA",
+            "news": []
+          },
+          {
+            "name": "Meta",
+            "news": []
+          }
+        ]
+      },
+      "domestic": {
+        "vendors": [
+          {
+            "name": "阿里云",
+            "news": []
+          },
+          {
+            "name": "火山引擎",
+            "news": []
+          },
+          {
+            "name": "DeepSeek",
+            "news": [
+              {
+                "title": "DeepSeek 更新自研分布式文件系统 3FS，首次公开系统论文",
+                "summary": "12月18日，DeepSeek 更新自研开源分布式文件系统 3FS，并将 GitHub 默认分支迁移至 vnext，首次公开系统论文。3FS 是 DeepSeek 于 2025 年 2 月首次开源的 Fire-Flyer 文件系统，用于支撑大规模模型训练的数据读写。",
+                "link": "https://tech.ifeng.com/c/8yz0ZcrnkDt",
+                "tags": [
+                  "分布式系统",
+                  "开源",
+                  "训练"
+                ],
+                "source": "凤凰网",
+                "time": "12月18日"
+              }
+            ]
+          },
+          {
+            "name": "腾讯",
+            "news": [
+              {
+                "title": "腾讯 WorkBuddy 接入阿里最新一代千问大模型 Qwen4-Max",
+                "summary": "12月19日消息，腾讯 WorkBuddy 宣布内置模型正式接入阿里最新一代千问大模型 Qwen4-Max。该模型拥有 2.4 万亿参数，具备原生视觉能力，支持百万 token 上下文窗口，未来将面向所有用户开放。",
+                "link": "https://www.tmtpost.com/nictation/8246539.html",
+                "tags": [
+                  "模型接入",
+                  "千问"
+                ],
+                "source": "钛媒体",
+                "time": "12月19日消息"
+              }
+            ]
+          },
+          {
+            "name": "小米",
+            "news": []
+          },
+          {
+            "name": "智谱AI",
+            "news": []
+          },
+          {
+            "name": "月之暗面",
+            "news": [
+              {
+                "title": "月之暗面首款 Flash 级模型 Kimi K3.2 Flash 曝光",
+                "summary": "12月19日消息，X 平台博主爆料称，月之暗面首款 Flash 级模型 Kimi K3.2 Flash 已部署并交由早期测试者测试。该模型在保留 1M 完整上下文窗口的同时，具备视觉、视频处理及推理能力，预计本月正式发布。",
+                "link": "https://g.pconline.com.cn/x/2187/21878434.html",
+                "tags": [
+                  "Flash模型",
+                  "多模态"
+                ],
+                "source": "太平洋科技",
+                "time": "12月19日消息"
+              }
+            ]
+          },
+          {
+            "name": "华为",
+            "news": []
+          }
+        ]
+      },
+      "other": {
+        "categories": [
+          {
+            "name": "其他厂商",
+            "cards": [
+              {
+                "title": "苹果",
+                "news": [
+                  {
+                    "title": "苹果招聘 Siri 智能体建模工程师",
+                    "summary": "12月20日消息，苹果 Siri 团队发布招聘信息，寻求\"机器学习研究工程师：Siri 智能体建模\"，参与定义 AI 模型如何理解用户请求、推理并完成任务，为全球数十亿用户服务。相关工作涉及训练可执行任务的大语言模型，并优化其运行速度使其可在设备本地运行。",
+                    "link": "https://www.bjnews.com.cn/detail/1797735463129137.html",
+                    "tags": [
+                      "Siri",
+                      "智能体",
+                      "招聘"
+                    ],
+                    "source": "新京报",
+                    "time": "12月20日消息"
+                  }
+                ]
+              },
+              {
+                "title": "索尼",
+                "news": [
+                  {
+                    "title": "索尼新专利曝光：PS6 或借云端 AI 训练主机端降噪模型",
+                    "summary": "12月20日消息，索尼近期在美国提交一项渲染技术专利，描述由云端 AI 训练另一个 AI，使其在游戏运行时为画面降噪，对标英伟达 DLSS 光线重建。业界预计索尼和微软都会研究把这项技术带到各自基于 AMD 硬件的新一代主机上。",
+                    "link": "https://u.360.cn/news/article/368965/",
+                    "tags": [
+                      "云端AI",
+                      "降噪",
+                      "专利"
+                    ],
+                    "source": "360科技",
+                    "time": "12月20日消息"
+                  }
+                ]
+              },
+              {
+                "title": "General Reasoning",
+                "news": [
+                  {
+                    "title": "复古 AI 聊天机器人 ChatY2K 亮相，知识截止 1999 年底",
+                    "summary": "当地时间12月17日，General Reasoning 公司发布复古风格 AI 聊天应用 ChatY2K，采用 200 亿参数的 Relic-Y2K-20B-Chat 模型，知识截止日期为 1999 年 12 月 31 日，使用 2000 年以前的文本训练。该公司表示未来版本有望用于测试 AI 的科学发现和长期预测能力。",
+                    "link": "https://t.cj.sina.com.cn/articles/view/1826017320/6cd6d028040020pco",
+                    "tags": [
+                      "复古AI",
+                      "聊天机器人"
+                    ],
+                    "source": "新浪财经",
+                    "time": "当地时间12月17日"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "自动驾驶",
+            "cards": []
+          },
+          {
+            "name": "具身智能",
+            "cards": [
+              {
+                "title": "众擎",
+                "news": [
+                  {
+                    "title": "众擎量产版人形机器人 T800 完成全球首例三周空翻",
+                    "summary": "12月19日消息，众擎机器人宣布量产版人形机器人 T800 成功完成全球首例三周空翻特技。T800 身高 1.73 米、重 75-80 公斤，实现原地空翻 1080 度。该机器人定价 18 万元起，搭载全栈一体化高爆发关节模组，峰值扭矩 450N·m。",
+                    "link": "https://news.china.com/socialgd/10000169/20261219/50063606.html",
+                    "tags": [
+                      "人形机器人",
+                      "空翻"
+                    ],
+                    "source": "中华网",
+                    "time": "12月19日消息"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "AI出海",
+            "cards": []
+          },
+          {
+            "name": "投资资讯",
+            "cards": []
+          },
+          {
+            "name": "行业趋势&观点",
+            "cards": []
+          }
+        ]
+      },
+      "ranking": {
+        "platforms": [
+          {
+            "name": "LMArena",
+            "date": "2026-09-13",
+            "link": "https://lmarena.ai/leaderboard/text",
+            "rankings": [
+              {
+                "model": "claude-fable-5",
+                "score": "1506",
+                "change": "±5"
+              },
+              {
+                "model": "claude-opus-4-6-high",
+                "score": "1505",
+                "change": "±4"
+              },
+              {
+                "model": "claude-opus-4-7-high",
+                "score": "1502",
+                "change": "±4"
+              },
+              {
+                "model": "muse-spark-1.2 (xHigh)",
+                "score": "1500",
+                "change": "±11"
+              },
+              {
+                "model": "claude-fable-5.1-max",
+                "score": "1498",
+                "change": "±8"
+              },
+              {
+                "model": "claude-opus-4-6",
+                "score": "1497",
+                "change": "±3"
+              },
+              {
+                "model": "claude-opus-4-7",
+                "score": "1494",
+                "change": "±4"
+              },
+              {
+                "model": "muse-spark-1.3-max",
+                "score": "1493",
+                "change": "±9"
+              },
+              {
+                "model": "gemini-3.8-flash-high",
+                "score": "1493",
+                "change": "±9"
+              },
+              {
+                "model": "claude-opus-5-high",
+                "score": "1493",
+                "change": "±4"
+              },
+              {
+                "model": "muse-spark-1.1",
+                "score": "1493",
+                "change": "±5"
+              },
+              {
+                "model": "gemini-3.7-flash-high",
+                "score": "1490",
+                "change": "±8"
+              },
+              {
+                "model": "muse-spark",
+                "score": "1488",
+                "change": "±6"
+              },
+              {
+                "model": "claude-opus-5-max",
+                "score": "1487",
+                "change": "±5"
+              },
+              {
+                "model": "gemini-3.1-pro-preview",
+                "score": "1487",
+                "change": "±3"
+              },
+              {
+                "model": "gemini-3-pro",
+                "score": "1485",
+                "change": "±4"
+              },
+              {
+                "model": "kimi-k3-max",
+                "score": "1485",
+                "change": "±5"
+              },
+              {
+                "model": "gpt-5.6-sol-xhigh",
+                "score": "1483",
+                "change": "±5"
+              },
+              {
+                "model": "glm-5.3-max",
+                "score": "1483",
+                "change": "±6"
+              },
+              {
+                "model": "gpt-5.5-high",
+                "score": "1482",
+                "change": "±4"
+              }
+            ]
+          },
+          {
+            "name": "OpenRouter",
+            "date": "2026-12-17",
+            "link": "https://openrouter.ai/rankings",
+            "rankings": [
+              {
+                "model": "DeepSeek V4.1 Flash 1017 (deepseek)",
+                "score": "75T tokens",
+                "change": "↑7%"
+              },
+              {
+                "model": "DeepSeek V4.1 Flash 1214 (deepseek)",
+                "score": "63.6T tokens",
+                "change": "—"
+              },
+              {
+                "model": "Muse Ember 1.1 (free) (meta)",
+                "score": "19.8T tokens",
+                "change": "↑365%"
+              },
+              {
+                "model": "DeepSeek V4.1 Flash (deepseek)",
+                "score": "12T tokens",
+                "change": "↓4%"
+              },
+              {
+                "model": "GLM 5.3 Flash (z-ai)",
+                "score": "11.7T tokens",
+                "change": "↓15%"
+              },
+              {
+                "model": "Claude Opus 5.5 (anthropic)",
+                "score": "9.67T tokens",
+                "change": "↓13%"
+              },
+              {
+                "model": "GPT-6 Luna (openai)",
+                "score": "8.69T tokens",
+                "change": "↑8%"
+              },
+              {
+                "model": "Hy4 flash (tencent)",
+                "score": "6.4T tokens",
+                "change": "↓15%"
+              },
+              {
+                "model": "Kimi K3.1 Pro (moonshotai)",
+                "score": "5.9T tokens",
+                "change": "↓20%"
+              },
+              {
+                "model": "Jev 1.13 (typesafe)",
+                "score": "4.36T tokens",
+                "change": "↑39%"
+              },
+              {
+                "model": "MiniMax M3.1 Flash (minimax)",
+                "score": "3.54T tokens",
+                "change": "↓21%"
+              },
+              {
+                "model": "Nemotron 3 Ultra (free) (nvidia)",
+                "score": "3.46T tokens",
+                "change": "↓20%"
+              },
+              {
+                "model": "Claude Sonnet 5.5 (anthropic)",
+                "score": "3.39T tokens",
+                "change": "↑9%"
+              },
+              {
+                "model": "GLM 5.4 (z-ai)",
+                "score": "3.35T tokens",
+                "change": "↑43%"
+              },
+              {
+                "model": "Claude Haiku 5.5 (anthropic)",
+                "score": "3.33T tokens",
+                "change": "↓7%"
+              },
+              {
+                "model": "Gemini 4 Neon (google)",
+                "score": "3.19T tokens",
+                "change": "↓3%"
+              },
+              {
+                "model": "Jev 1.14 (typesafe)",
+                "score": "3.01T tokens",
+                "change": "↑4%"
+              },
+              {
+                "model": "Nemotron 3.5 Super VL (free) (nvidia)",
+                "score": "2.62T tokens",
+                "change": "↓5%"
+              },
+              {
+                "model": "GPT-6.2 Sol (openai)",
+                "score": "2.62T tokens",
+                "change": "↓8%"
+              },
+              {
+                "model": "GLM 5.3 (z-ai)",
+                "score": "2.43T tokens",
+                "change": "↓22%"
+              }
+            ]
+          },
+          {
+            "name": "Product Hunt",
+            "date": "2026-09-16",
+            "link": "https://www.producthunt.com/",
+            "rankings": [
+              {
+                "name": "Weave Router 2.0",
+                "category": "Open Source",
+                "rank": 1,
+                "link": "https://weaverouter.com"
+              },
+              {
+                "name": "Appwrite 2.0",
+                "category": "Open Source",
+                "rank": 2,
+                "link": "https://appwrite.io"
+              },
+              {
+                "name": "Gemini 3.8 & 3.8 Live Extended Thinking",
+                "category": "Bots",
+                "rank": 3,
+                "link": "https://gemini.google.com"
+              },
+              {
+                "name": "Toki Coordination",
+                "category": "Productivity",
+                "rank": 4,
+                "link": "https://toki.co"
+              },
+              {
+                "name": "CAT ME app",
+                "category": "Cats",
+                "rank": 5,
+                "link": "https://catme.app"
+              },
+              {
+                "name": "Expand Board for macOS",
+                "category": "Mac",
+                "rank": 6,
+                "link": "https://expandboard.app"
+              },
+              {
+                "name": "Thread",
+                "category": "Android",
+                "rank": 7,
+                "link": "https://thread.so"
+              },
+              {
+                "name": "Fide Island",
+                "category": "Mac",
+                "rank": 8,
+                "link": "https://fide.is"
+              },
+              {
+                "name": "Twigg",
+                "category": "API",
+                "rank": 9,
+                "link": "https://twigg.ai"
+              },
+              {
+                "name": "Viktor.com",
+                "category": "Productivity",
+                "rank": 0,
+                "link": "https://viktor.com"
+              },
+              {
+                "name": "ZeroClick",
+                "category": "Payments",
+                "rank": 10,
+                "link": "https://zeroclick.ai"
+              },
+              {
+                "name": "Jottoo",
+                "category": "Productivity",
+                "rank": 11,
+                "link": "https://jottoo.ai"
+              },
+              {
+                "name": "flat.social",
+                "category": "Events",
+                "rank": 12,
+                "link": "https://flat.social"
+              },
+              {
+                "name": "Project Feed",
+                "category": "Design Tools",
+                "rank": 13,
+                "link": "https://projectfeed.co"
+              },
+              {
+                "name": "Convo",
+                "category": "Sales",
+                "rank": 14,
+                "link": "https://convo.ai"
+              },
+              {
+                "name": "LM-Kit One",
+                "category": "API",
+                "rank": 0,
+                "link": "https://lm-kit.com"
+              },
+              {
+                "name": "PeakHour 6",
+                "category": "Mac",
+                "rank": 15,
+                "link": "https://peakhour.app"
+              },
+              {
+                "name": "CreatorHat",
+                "category": "Safari Extensions",
+                "rank": 16,
+                "link": "https://creatorhat.com"
+              },
+              {
+                "name": "PhraseVault 3.0",
+                "category": "Mac",
+                "rank": 17,
+                "link": "https://phrasevault.app"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
   "2026-12-21": {
     "date": "2026-12-21",
     "sections": {
