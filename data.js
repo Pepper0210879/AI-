@@ -1,5 +1,5 @@
 window.__RAW_DATA = {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "sections": {
     "overseas": {
       "vendors": [
@@ -7,16 +7,40 @@ window.__RAW_DATA = {
           "name": "OpenAI",
           "news": [
             {
-              "title": "OpenAI 成立 AI 转型学院，年薪最高 40.5 万美元招负责人",
-              "summary": "12月26日消息，据 Business Insider 报道，OpenAI 在官网发布「AI 转型学院全球负责人」招聘启事，基本年薪 34.7 万至 40.5 万美元（约合人民币 233 万至 272 万元），另加股权。该学院定位集研究、教学与公共讨论于一体的全球性学术中心，核心研究「AI 如何改变组织」，首个研究对象即 OpenAI 自身。",
-              "link": "https://www.qbitai.com/2026/12/519708.html",
+              "title": "OpenAI 公布 8 篇新预印本，宣称证明强形式 BSD 猜想",
+              "summary": "12月27日消息，OpenAI 更新公开数学研究仓库，新增 8 篇标注日期为 12 月 25 日的预印本，称其内部尚未发布的模型给出了千禧年难题之一 BSD 猜想的强形式证明，并将结果推广到数域上的阿贝尔簇。除此前公布的秩形式外，此次还给出了 L 函数展开后第一个非零项的系数公式，各篇手稿验证进度不同，仍有待数学界独立检验。",
+              "link": "https://36kr.com/p/4131157877647112",
               "tags": [
-                "招聘",
-                "AI转型",
-                "教育"
+                "数学",
+                "预印本",
+                "BSD猜想"
               ],
-              "source": "量子位",
-              "time": "12月26日消息"
+              "source": "36氪",
+              "time": "12月27日消息"
+            },
+            {
+              "title": "OpenAI 亲自下场造人形机器人，电机电池都要自研",
+              "summary": "12月27日消息，OpenAI 官网近期上线多个机器人研发岗位，涵盖计算硬件、电气工程、运动控制、机械设计及制造工程等方向，工作地点主要位于美国旧金山。其中一则招聘明确提及，工程师将负责开发用于驱动 OpenAI 人形机器人的 AI 推理计算系统。除推理计算系统外，公司还在招募电池管理、电机和执行器研发工程师，部分岗位要求具备机器人硬件量产经验，但目前尚未公布自研人形机器人的外观、规划及量产时间表。",
+              "link": "https://finance.sina.cn/tech/2026-12-27/detail-inkfqynv4993609.d.html",
+              "tags": [
+                "人形机器人",
+                "招聘",
+                "硬件"
+              ],
+              "source": "新浪财经",
+              "time": "12月27日消息"
+            },
+            {
+              "title": "美国参议员质问奥特曼：囤枪和黄金，你们知道什么我们不知道的事",
+              "summary": "12月28日消息，美国联邦参议员伯尼·桑德斯在社交平台 X 上发文，质疑 OpenAI 首席执行官萨姆·奥特曼等亿万富翁为何在为「世界末日」作准备。桑德斯称，奥特曼已囤积枪支、黄金、抗生素和防毒面具，如今又为其住宅加装一套造价 140 万美元的太阳能供电系统，以及备用发电机、储水罐和丙烷储备设施。",
+              "link": "https://m.jrj.com.cn/madapter/finance/2026/12/28074259673540.shtml",
+              "tags": [
+                "AI安全",
+                "奥特曼",
+                "质疑"
+              ],
+              "source": "金融界",
+              "time": "12月28日消息"
             }
           ]
         },
@@ -24,28 +48,16 @@ window.__RAW_DATA = {
           "name": "Anthropic",
           "news": [
             {
-              "title": "Claude 营收增速恐从 47% 掉到 14%，9000 亿算力账单压顶",
-              "summary": "12月27日消息，巴克莱估算 Anthropic 四季度营收环比增速从三季度的 47% 降至 14%，招股书显示其背着 9009 亿美元算力承诺，几乎全为不可取消的「照付不议」合同。巴克莱将四季度视为谷底，预计 2027 年环比增速将回升至 20%-29%。",
-              "link": "https://news.qq.com/rain/a/20261227A0AQ4K00",
+              "title": "Anthropic 被曝从东亚扫货超 850 吨实体书，扫描后销毁",
+              "summary": "12月28日消息，据央视新闻报道，美国 AI 公司 Anthropic 被曝将其触角伸至东亚，从韩国、日本及中国台湾地区购入合计超过 850 吨、约数十万册的纸质书，扫描投喂 AI 后销毁。购买实体书、拆脊扫描后销毁，已成为美国人工智能公司以更低成本获取语料的途径。",
+              "link": "https://m.thepaper.cn/newsDetail_forward_34780956",
               "tags": [
-                "营收",
-                "算力",
-                "预测"
+                "版权",
+                "训练数据",
+                "书籍"
               ],
-              "source": "新智元",
-              "time": "12月27日消息"
-            },
-            {
-              "title": "韩国首尔大学教授宣布停用 Claude，质疑科研成果被偷",
-              "summary": "12月27日消息，首尔大学生命科学部副教授马丁·施泰因内格近日宣布停止使用 Anthropic 的 Claude 模型。这是 Anthropic 限制 Claude 用于预训练研究、引发全球开源社区抵制后，学术界对「#DeClaude」抵制潮的又一响应。",
-              "link": "https://www.ithome.com/1/048/160.htm",
-              "tags": [
-                "抵制",
-                "学术",
-                "Claude"
-              ],
-              "source": "IT之家",
-              "time": "12月27日消息"
+              "source": "澎湃新闻",
+              "time": "12月28日消息"
             }
           ]
         },
@@ -53,69 +65,30 @@ window.__RAW_DATA = {
           "name": "Google",
           "news": [
             {
-              "title": "谷歌 Antigravity 开放云端部署，用户可直接发布应用",
-              "summary": "12月27日消息，谷歌 Antigravity 现支持从 Google Cloud 远程代理部署应用，无需本地配置云工具，符合条件的 AI Pro / Ultra 个人账号免绑信用卡即可免费部署最多 10 个应用。",
-              "link": "https://www.ithome.com/1/048/042.htm",
+              "title": "谷歌限制 Gemini 协助破解加密系统",
+              "summary": "12月27日，谷歌 DeepMind 宣布，已为最新 Gemini 模型 Carbon 和 Neon 上线防护机制，防止用户利用它们破解主流加密软件，并将更新禁止使用条款，明确禁止借助其模型破解这类加密技术。谷歌表示，这套防护机制只针对少量特定提问，安全团队仍可使用 Gemini 完成向后量子加密迁移的代码开发，模型也可用于密码分析相关课程学习。",
+              "link": "http://finance.sina.com.cn/roll/2026-12-28/doc-inkfrrkr5342098.shtml",
               "tags": [
-                "应用部署",
-                "云服务",
-                "开发工具"
+                "Gemini",
+                "加密",
+                "安全"
               ],
-              "source": "IT之家",
-              "time": "12月27日消息"
+              "source": "新浪财经",
+              "time": "12月27日"
             }
           ]
         },
         {
           "name": "xAI",
-          "news": [
-            {
-              "title": "马斯克剧透 Grok 4.8：改用 1.8T 循环模型",
-              "summary": "12月27日消息，马斯克密集发文披露 Grok 4.8 最新进展：放弃 1.7T 非循环方案，改用 1.8T 循环模型并已进入强化学习阶段，AA 指数跑分 56.8 分位列第 6。3.6T 循环模型训练已启动，预计约 20 天完成。",
-              "link": "https://www.ithome.com/1/048/139.htm",
-              "tags": [
-                "Grok",
-                "模型训练",
-                "基准测试"
-              ],
-              "source": "IT之家",
-              "time": "12月27日消息"
-            }
-          ]
+          "news": []
         },
         {
           "name": "NVIDIA",
-          "news": [
-            {
-              "title": "Omdia：2027 年 HBM 价格或涨 50%-90%，英伟达份额降至 43%",
-              "summary": "12月27日消息，Omdia 报告显示，英伟达 HBM 需求占比将从去年的 71% 降至今年的 57%，明年进一步降至 43%。尽管短期需求下滑，但 2027 年 HBM 价格已敲定，较今年高出 50%-90%。",
-              "link": "https://www.ithome.com/1/048/124.htm",
-              "tags": [
-                "HBM",
-                "存储",
-                "芯片"
-              ],
-              "source": "IT之家",
-              "time": "12月27日消息"
-            }
-          ]
+          "news": []
         },
         {
           "name": "Meta",
-          "news": [
-            {
-              "title": "Meta 版权诉讼文件解封：AI 截留流量却零分成",
-              "summary": "12月27日消息，Meta 被诉未经许可用内容训练 Llama 模型，承认使用约 71.5 万条网页记录。解封的法庭文件显示，Meta AI 回答引用外部链接仅 0.24%，正绕过网站截留流量却未向出版商分润，法院尚未裁决。",
-              "link": "https://www.ithome.com/1/048/036.htm",
-              "tags": [
-                "版权",
-                "Llama",
-                "诉讼"
-              ],
-              "source": "IT之家",
-              "time": "12月27日消息"
-            }
-          ]
+          "news": []
         }
       ]
     },
@@ -131,24 +104,24 @@ window.__RAW_DATA = {
         },
         {
           "name": "DeepSeek",
-          "news": [
-            {
-              "title": "Deepseek Harness 0.4.0 首个 rc 版本发布",
-              "summary": "12月27日消息，Deepseek Harness 0.4.0 首个 rc 版本发布，新增会话全文搜索、辅助模型配置、多本地目录工作区等功能，同时重构 Agent 与 Session 接口，调整上下文压缩策略，并移除 workflow 和 Ralph 工具。",
-              "link": "https://www.ithome.com/1/047/995.htm",
-              "tags": [
-                "开发工具",
-                "Agent",
-                "更新"
-              ],
-              "source": "IT之家",
-              "time": "12月27日消息"
-            }
-          ]
+          "news": []
         },
         {
           "name": "腾讯",
-          "news": []
+          "news": [
+            {
+              "title": "腾讯网盘内测名额开始发放，面向 AI 智能体提供 5GB 存储",
+              "summary": "12月27日消息，腾讯网盘开始向内测申请用户发放名额，普通用户免费提供 5GB 存储空间，升级 Buddy One 会员可享 1TB 容量。该网盘主要面向 AI 智能体，作为旗下 WorkBuddy 套件统一的存储平台，可连接腾讯文档、WorkBuddy 资料库等服务，支持 WorkBuddy 桌面版、DeepSeek Harness 和 OpenClaw 等智能体调用，用户还可通过 MCP 协议接入更多工具。",
+              "link": "https://tech.ifeng.com/c/8zCP53mX78c",
+              "tags": [
+                "AI Agent",
+                "存储",
+                "内测"
+              ],
+              "source": "凤凰网",
+              "time": "12月27日消息"
+            }
+          ]
         },
         {
           "name": "小米",
@@ -174,52 +147,53 @@ window.__RAW_DATA = {
           "name": "其他厂商",
           "cards": [
             {
-              "title": "SK海力士",
+              "title": "苹果",
               "news": [
                 {
-                  "title": "SK 海力士宣布完成 HBM4E 研发并进入量产",
-                  "summary": "12月27日消息，SK 海力士宣布完成 8 层堆叠 HBM4E 研发并量产，采用第六代 10nm 级制程，速率超 16Gbps、能效提升超 20%，适配高端 AI 算力需求。",
-                  "link": "https://news.qq.com/rain/a/20261227A0AIGH00",
-                  "tags": [
-                    "HBM",
-                    "存储",
-                    "芯片"
-                  ],
-                  "source": "财联社",
-                  "time": "12月27日消息"
-                }
-              ]
-            },
-            {
-              "title": "索尼",
-              "news": [
-                {
-                  "title": "索尼更新 PlayStation 隐私政策：可用玩家数据训练 AI",
-                  "summary": "12月27日消息，索尼更新 PS 隐私政策，明确可用用户个人信息训练 AI 与机器学习模型，涵盖语音聊天、客服录音、游戏录像等。新规 2026 年 9 月生效，但未提供退出选项。",
-                  "link": "https://www.ithome.com/1/048/017.htm",
+                  "title": "苹果手表 AI 功能再陷隐私争议，不存录音也可能涉嫌窃听",
+                  "summary": "12月27日消息，苹果为 Apple Watch Series 12 和 Ultra 4 开发的 Siri Recap 与 Live Rewind 两项 AI 功能再次引发隐私争议。美国法律专家指出，即便设备不保存录音，未经允许获取他人私密谈话内容也可能违反当地联邦窃听法。苹果此前解释原始音频在芯片内处理完成后立即删除，但仍决定推迟两项功能正式发布，初期仅支持英语，暂不在中国及欧盟市场推出。",
+                  "link": "https://tech.ifeng.com/c/8zBqiiiWum5",
                   "tags": [
                     "隐私",
-                    "AI训练",
-                    "游戏"
+                    "Apple Watch",
+                    "AI摘要"
                   ],
-                  "source": "IT之家",
+                  "source": "凤凰网",
                   "time": "12月27日消息"
                 }
               ]
             },
             {
-              "title": "OPPO",
+              "title": "Mistral",
               "news": [
                 {
-                  "title": "OPPO 刘作虎：小布今年回答 150 亿次提问",
-                  "summary": "12月26日消息，OPPO 首席产品官刘作虎发布微博称，AI 助手小布 2026 年回答了 150 亿次提问，办事 42 亿次。",
-                  "link": "https://www.ithome.com/1/047/868.htm",
+                  "title": "法国 AI 公司 Mistral 遭网络攻击，Vibe 沙盒环境被入侵",
+                  "summary": "12月28日消息，法国人工智能公司 Mistral AI 已开始通知部分客户，其云端基础设施遭遇网络攻击，旗下 AI 助手 Vibe 的部分工作环境被未经授权的第三方访问。此次事件涉及 Vibe Code 和 Vibe Work 两款产品，可能泄露的信息包括项目源代码、上传的文档、历史聊天记录及 API 密钥等。公司尚无法确认攻击者具体获取了哪些数据，建议受影响用户更换登录凭据。",
+                  "link": "https://www.ithome.com/1/048/271.htm",
                   "tags": [
-                    "AI助手",
-                    "数据"
+                    "网络安全",
+                    "数据泄露",
+                    "Mistral"
                   ],
                   "source": "IT之家",
-                  "time": "12月26日消息"
+                  "time": "12月28日消息"
+                }
+              ]
+            },
+            {
+              "title": "摩尔线程",
+              "news": [
+                {
+                  "title": "北京移动千卡级「京芯」智算中心投运，摩尔线程提供算力底座",
+                  "summary": "12月28日消息，北京移动千卡级「京芯」智算中心一期正式点亮，以摩尔线程 MTT S5000 训推一体全功能 GPU 为算力底座，一期部署 1500P AI 算力，最高可形成一万亿个 GLM 类大模型词元的日产能，首月即实现满载。",
+                  "link": "https://finance.sina.cn/stock/jdts/2026-12-28/detail-inkfrzym5241309.d.html",
+                  "tags": [
+                    "智算中心",
+                    "GPU",
+                    "算力"
+                  ],
+                  "source": "新浪财经",
+                  "time": "12月28日消息"
                 }
               ]
             }
@@ -229,19 +203,53 @@ window.__RAW_DATA = {
           "name": "自动驾驶",
           "cards": [
             {
+              "title": "比亚迪",
+              "news": [
+                {
+                  "title": "比亚迪发布天神之眼 C 城市领航，超 300 万车主终身免费",
+                  "summary": "12月27日消息，比亚迪发布天神之眼 C 城市领航（视觉版），启动公司迄今规模最大的一次 OTA 升级，涉及超过 300 万名车主。比亚迪集团高级副总裁杨冬生宣布，天神之眼 C 智能辅助驾驶终身免费，智能泊车功能由比亚迪终身兜底。该系统采用纯视觉方案，算力 100 TOPS，首批升级当天启动，覆盖钛 7、汉、宋 Pro、海豚和海狮 06。",
+                  "link": "https://www.yicai.com/brief/103508523.html",
+                  "tags": [
+                    "智驾",
+                    "OTA",
+                    "视觉方案"
+                  ],
+                  "source": "第一财经",
+                  "time": "12月27日消息"
+                }
+              ]
+            },
+            {
               "title": "地平线",
               "news": [
                 {
-                  "title": "地平线余凯回应「为什么不造车」：做能力圈内的事",
-                  "summary": "12月26日消息，地平线发布「Horizon On Air」视频播客，创始人、CEO 余凯与媒体人易立竞对谈。谈及为何不造车，余凯表示要做能力圈内的事，人生烦恼都来自贪多。",
-                  "link": "https://www.ithome.com/1/047/930.htm",
+                  "title": "比亚迪追加投资地平线，合作拓展到具身智能",
+                  "summary": "12月27日消息，地平线披露，比亚迪拟斥资约 3.9 亿港元增持，双方还在 12 月 25 日签下为期五年的战略合作框架协议，计划把合作从智能驾驶、智能座舱和车规级芯片拓展到具身智能。比亚迪拟以每股 3.439 港元认购约 1.134 亿股 B 类普通股，若认股权证全部行权，投资总额将达到约 7.8 亿港元。",
+                  "link": "http://finance.sina.com.cn/wm/2026-12-27/doc-inkfqpwu5870539.shtml",
                   "tags": [
-                    "自动驾驶",
-                    "观点",
-                    "战略"
+                    "投资",
+                    "智驾芯片",
+                    "具身智能"
                   ],
-                  "source": "IT之家",
-                  "time": "12月26日消息"
+                  "source": "新浪财经",
+                  "time": "12月27日消息"
+                }
+              ]
+            },
+            {
+              "title": "小鹏",
+              "news": [
+                {
+                  "title": "小鹏极睿智芯与斯年智驾、均联智行签三方合作，推 L4 物理 AI 方案",
+                  "summary": "12月28日消息，小鹏集团旗下极睿智芯与斯年智驾、均胜电子旗下均联智行签署三方战略合作框架协议，将基于小鹏图灵 AI 芯片联合开发高算力域控制器，并推出 L4 级重载物理 AI 解决方案。小鹏集团董事长何小鹏随后发文称，2027 年起小鹏将从以 2C 硬件为主，积极进入 2C 硬件 + 2C 软件 + 2B 面向全球合作的新商业模式。",
+                  "link": "https://c.m.163.com/news/a/LF7PHMLT0519D45U.html",
+                  "tags": [
+                    "图灵芯片",
+                    "L4",
+                    "商业模式"
+                  ],
+                  "source": "网易",
+                  "time": "12月28日消息"
                 }
               ]
             }
@@ -251,36 +259,19 @@ window.__RAW_DATA = {
           "name": "具身智能",
           "cards": [
             {
-              "title": "优必选",
+              "title": "智元",
               "news": [
                 {
-                  "title": "优必选工业人形机器人累计下线破 5000 台",
-                  "summary": "12月27日消息，继 2025 年 12 月第 1000 台下线后，优必选仅用一年时间达成 5000 台工业人形机器人量产里程碑，旗下 Walker S3 持续放量。",
-                  "link": "https://www.ithome.com/1/048/097.htm",
+                  "title": "智元机器人 12 月 29 日首发超拟人机器人 NORA，定位「具身偶像」",
+                  "summary": "12月27日消息，智元机器人发布新品预告，宣布将于 12 月 29 日下午 2 点 30 分正式发布超拟人智能机器人 NORA，并将其定位为全球首个「具身偶像」。从目前公布的信息看，NORA 将重点探索机器人的拟人化外观、动作表现和人机互动能力，进一步拓展人形机器人在文化娱乐领域的应用。此前智元已多次让机器人登上舞台。",
+                  "link": "https://www.bbtnews.com.cn/2026/1227/615348.shtml",
                   "tags": [
                     "人形机器人",
-                    "量产",
-                    "工业"
+                    "具身智能",
+                    "发布"
                   ],
-                  "source": "IT之家",
+                  "source": "北京商报",
                   "time": "12月27日消息"
-                }
-              ]
-            },
-            {
-              "title": "天马",
-              "news": [
-                {
-                  "title": "天马 AI 机器人智面屏 CES 2027 全球首发",
-                  "summary": "12月26日消息，天马宣布 AI 机器人智面屏将在 CES 2027 全球首发，该屏为柔性曲面 OLED，可随型贴合机器人头部，呈现眼神微动、自然眨眼等动态表情，经过全温域抗振测试。",
-                  "link": "https://www.ithome.com/1/047/975.htm",
-                  "tags": [
-                    "机器人",
-                    "显示屏",
-                    "CES"
-                  ],
-                  "source": "IT之家",
-                  "time": "12月26日消息"
                 }
               ]
             }
@@ -292,127 +283,145 @@ window.__RAW_DATA = {
         },
         {
           "name": "投资资讯",
-          "cards": []
+          "cards": [
+            {
+              "title": "a16z",
+              "news": [
+                {
+                  "title": "a16z 被曝投资 AI「脱衣」软件",
+                  "summary": "12月26日消息，据英国《金融时报》中文网报道，风投巨头安德里森·霍洛维茨（a16z）已向提供露骨对话或图像的人工智能公司投资数亿美元，其中一些公司允许用户虚拟脱去照片中人物的衣服，或提供有性暗示的聊天功能。a16z 创立于 2009 年，是全球规模最大、投资最活跃的风险投资公司之一，持有 SpaceX、OpenAI、Databricks 和 Anduril 的股份。",
+                  "link": "https://www.gamersky.com/news/202612/2280488.shtml",
+                  "tags": [
+                    "投资",
+                    "AI应用",
+                    "争议"
+                  ],
+                  "source": "游民星空",
+                  "time": "12月26日消息"
+                }
+              ]
+            }
+          ]
         },
         {
           "name": "行业趋势&观点",
           "cards": [
             {
-              "title": "AI安全",
+              "title": "AI人才流失",
               "news": [
                 {
-                  "title": "曝黑客借 AI 攻击国内支付机构结算账户",
-                  "summary": "12月27日消息，据财新报道，国内 50 余家第三方支付机构银企直连端口遭黑客用 AI 工具入侵，个别企业被盗划数百万元，系今年 9 月以来全球金融系统遭 AI 密集攻击的首个中国大陆案例。",
-                  "link": "https://www.ithome.com/1/048/031.htm",
+                  "title": "OpenAI、Anthropic、DeepMind 今年至少 16 名研究员离职",
+                  "summary": "12月26日消息，据统计，自今年 2 月以来，OpenAI、Anthropic 和谷歌 DeepMind 已有至少 16 名研究人员和工程师离职。翻看其中多人的辞职声明，字里行间透露出对 AI 发展速度的焦虑，有人担心人类很快会失去对 AI 的控制，有人怀疑自己供职公司的价值。为此 TechCrunch 专门造了一个新词「Pace-quitting」，用来形容这股因 AI 发展过快而掀起的离职潮。",
+                  "link": "https://www.21jingji.com/article/20261226/herald/d0c680b924416c07688f2d2c9cd44b4d.html",
+                  "tags": [
+                    "离职",
+                    "人才",
+                    "AI焦虑"
+                  ],
+                  "source": "21世纪经济报道",
+                  "time": "12月26日消息"
+                }
+              ]
+            },
+            {
+              "title": "AI短剧",
+              "news": [
+                {
+                  "title": "抖音将限制同质化 AI 短剧上传数量",
+                  "summary": "12月26日消息，抖音集团短剧创作者中心发布「同质化 AI 剧治理公告」，将对大量发布严重同质化内容的账号实施上传数量限制，首批限制通知定于 12 月 28 日通过站内信发送。平台每月对相关账号及关联主体识别，当月可上传新剧数量根据上月上架作品中扣除严重同质化作品数量计算。DataEye 数据显示，10 月抖音旗下平台约 23.59 万部原生 AI 短剧中，91.6% 当月新增播放量未超 100 万。",
+                  "link": "http://finance.sina.com.cn/stock/t/2026-12-26/doc-inkfmuam6546925.shtml",
+                  "tags": [
+                    "AI短剧",
+                    "治理",
+                    "同质化"
+                  ],
+                  "source": "新浪财经",
+                  "time": "12月26日消息"
+                }
+              ]
+            },
+            {
+              "title": "纳德拉",
+              "news": [
+                {
+                  "title": "微软 CEO 纳德拉：AI 能否让人们过得更好，我也说不准",
+                  "summary": "12月28日消息，微软 CEO 萨提亚·纳德拉在谈及人工智能发展前景时，将当下的 AI 热潮与文艺复兴时期相提并论。不过当被问及这场技术变革能否让人们过上更好的生活时，他并未给出肯定答案。纳德拉认可 AI 规模定律带来的技术突破，但对这些进步能否真正改善普通人生活仍持谨慎态度，认为技术抱负最终要回到「给人们日常生活带来什么改变」这一具体问题上。",
+                  "link": "https://sina.cn/news/detail/5381017567495692.html",
+                  "tags": [
+                    "观点",
+                    "微软",
+                    "AI前景"
+                  ],
+                  "source": "新浪",
+                  "time": "12月28日消息"
+                }
+              ]
+            },
+            {
+              "title": "全球IPO",
+              "news": [
+                {
+                  "title": "全球 IPO 资金向 AI 企业集中，2026 年募资翻番至 3806 亿美元",
+                  "summary": "12月27日消息，全球新股发行（IPO）市场中，资金明显向人工智能企业集中。2026 年相关募资规模较上年翻番，达到 3806 亿美元（约合 61 万亿日元），其中 Anthropic、SpaceX 两家公司的募资额占到总量的一半。另一方面，非科技领域募资规模下滑，市场表现冷暖分化。",
+                  "link": "https://video.sina.com.cn/p/finance/2026-12-27/detail-inkfpstr0911140.d.html",
+                  "tags": [
+                    "IPO",
+                    "融资",
+                    "AI"
+                  ],
+                  "source": "新浪财经",
+                  "time": "12月27日消息"
+                }
+              ]
+            },
+            {
+              "title": "人工智能法",
+              "news": [
+                {
+                  "title": "人工智能法草案提请全国人大常委会初次审议",
+                  "summary": "12月28日消息，《中华人民共和国人工智能法（草案）》提请十四届全国人大常委会第二十六次会议初次审议。这是我国首部人工智能领域专门法律草案，标志着人工智能治理立法进入新阶段，将为生成式人工智能、算法推荐等应用划出规范框架。",
+                  "link": "https://app.xinhuanet.com/news/article.html?articleId=20261228f895464153e04f6c82c9b9446caace8a",
+                  "tags": [
+                    "立法",
+                    "AI治理",
+                    "政策"
+                  ],
+                  "source": "新华网",
+                  "time": "12月28日消息"
+                }
+              ]
+            },
+            {
+              "title": "AI芯片出口",
+              "news": [
+                {
+                  "title": "特朗普拒绝签署涉华 AI 芯片出口管制法案",
+                  "summary": "12月28日消息，特朗普态度再反转，宣布拒绝签署涉华 AI 芯片出口管制法案，但允许其自动生效。特朗普称该法案「没有必要」且会严重损害美中关系，并表示「几乎所有的芯片都是在中国台湾制造的」。",
+                  "link": "https://c.m.163.com/news/a/LF7H61940550WHYR.html",
+                  "tags": [
+                    "芯片",
+                    "出口管制",
+                    "政策"
+                  ],
+                  "source": "网易",
+                  "time": "12月28日消息"
+                }
+              ]
+            },
+            {
+              "title": "辛顿",
+              "news": [
+                {
+                  "title": "「AI 教父」辛顿预警：2027 年 AI 行业或遇切尔诺贝利级事故",
+                  "summary": "12月28日消息，「AI 教父」杰弗里·辛顿在节目中发出警示，称 2026 年 Hugging Face 入侵事件已是 AI 风险预警，他预测 2027 年 AI 或酿成大规模危机，政界届时才会认真应对。辛顿长期呼吁对前沿 AI 进行更严格的监管。",
+                  "link": "http://finance.sina.com.cn/stock/bxjj/2026-12-28/doc-inkfrzyi4639266.shtml",
                   "tags": [
                     "AI安全",
-                    "金融",
-                    "黑客"
+                    "辛顿",
+                    "预警"
                   ],
-                  "source": "IT之家",
-                  "time": "12月27日消息"
-                }
-              ]
-            },
-            {
-              "title": "AI治理",
-              "news": [
-                {
-                  "title": "广州互联网法院判 AI 生成内容侵权案赔 1 万元",
-                  "summary": "12月27日消息，广州互联网法院审结一起 AI 生成内容侵权案：被告将无法核实来源的文档输入 AI 扩写，未加审核就标注原创发布，抹黑上市企业声誉，被判赔礼道歉并赔偿 1 万元。",
-                  "link": "https://www.ithome.com/1/048/027.htm",
-                  "tags": [
-                    "AI治理",
-                    "侵权",
-                    "法律"
-                  ],
-                  "source": "IT之家",
-                  "time": "12月27日消息"
-                }
-              ]
-            },
-            {
-              "title": "工信部",
-              "news": [
-                {
-                  "title": "工信部：积极推进 6G 创新，建设超大规模智算集群",
-                  "summary": "12月27日消息，工信部会议强调，2027 年要持续推进信息通信业高质量发展，加快建设新一代通信网，积极推进 6G 创新发展，建设超大规模智算集群，并深化骚扰电话整治。",
-                  "link": "https://www.ithome.com/1/047/818.htm",
-                  "tags": [
-                    "政策",
-                    "6G",
-                    "算力"
-                  ],
-                  "source": "IT之家",
-                  "time": "12月27日消息"
-                }
-              ]
-            },
-            {
-              "title": "李在明",
-              "news": [
-                {
-                  "title": "韩国总统李在明发文力推全民 AI",
-                  "summary": "12月26日消息，韩国总统李在明于 X 平台发文强调主权 AI 的必要性，称外国免费服务随时可能被封锁或大幅涨价。韩国政府推出的全民 AI 服务 ModuAI 已上线，由 SK 电讯、Kakao、KT 分别提供服务。",
-                  "link": "https://www.ithome.com/1/047/982.htm",
-                  "tags": [
-                    "政策",
-                    "主权AI",
-                    "公共服务"
-                  ],
-                  "source": "IT之家",
-                  "time": "12月26日消息"
-                }
-              ]
-            },
-            {
-              "title": "存储芯片",
-              "news": [
-                {
-                  "title": "全球存储芯片价格今年暴涨 300%",
-                  "summary": "12月26日消息，央视网援引高盛 12 月 22 日报告称，在 AI 数据中心需求爆发的推动下，今年全球存储芯片价格涨幅约为 300%，高盛预估 2028 年将迎来拐点。",
-                  "link": "https://www.ithome.com/1/047/903.htm",
-                  "tags": [
-                    "存储",
-                    "涨价",
-                    "AI需求"
-                  ],
-                  "source": "IT之家",
-                  "time": "12月26日消息"
-                }
-              ]
-            },
-            {
-              "title": "AI天气预报",
-              "news": [
-                {
-                  "title": "英机构 AI 天气预报模型误差降低约 13%",
-                  "summary": "12月26日消息，英国气象局与艾伦·图灵研究所联合推出 FastNet v2.0，通过创新训练方法解决小尺度天气细节预测难题，整体预报误差降低约 13%。",
-                  "link": "https://www.ithome.com/1/047/897.htm",
-                  "tags": [
-                    "天气预报",
-                    "AI应用",
-                    "研究"
-                  ],
-                  "source": "IT之家",
-                  "time": "12月26日消息"
-                }
-              ]
-            },
-            {
-              "title": "AI自我进化",
-              "news": [
-                {
-                  "title": "谷歌等实测：AI 自我进化 30 轮后陷入停滞",
-                  "summary": "12月26日消息，谷歌等多所高校联合测试 7 款主流大模型的自我改进能力，发现 AI 在 5 轮内可提升任务表现，但 30 轮实验后改进明显停滞，连续自我改进面临瓶颈。",
-                  "link": "https://www.ithome.com/1/047/888.htm",
-                  "tags": [
-                    "自我进化",
-                    "研究",
-                    "瓶颈"
-                  ],
-                  "source": "IT之家",
-                  "time": "12月26日消息"
+                  "source": "新浪财经",
+                  "time": "12月28日消息"
                 }
               ]
             }
@@ -531,108 +540,108 @@ window.__RAW_DATA = {
         },
         {
           "name": "OpenRouter",
-          "date": "2026-12-27",
+          "date": "2026-12-28",
           "link": "https://openrouter.ai/rankings",
           "rankings": [
             {
               "model": "DeepSeek V4.1 Flash 1214",
-              "score": "110T tokens",
-              "change": "↑12%"
+              "score": "118T tokens",
+              "change": "↑7%"
             },
             {
               "model": "DeepSeek V4.1 Flash 1017",
-              "score": "29.6T tokens",
-              "change": "↓49%"
-            },
-            {
-              "model": "DeepSeek V4.1 Flash",
-              "score": "10.7T tokens",
-              "change": "↓8%"
+              "score": "29.1T tokens",
+              "change": "↓42%"
             },
             {
               "model": "Hy4.1 flash",
-              "score": "9.64T tokens",
+              "score": "13.9T tokens",
               "change": "—"
             },
             {
+              "model": "DeepSeek V4.1 Flash",
+              "score": "10.4T tokens",
+              "change": "↓11%"
+            },
+            {
               "model": "GPT-6 Luna",
-              "score": "7.39T tokens",
-              "change": "↓14%"
+              "score": "7.69T tokens",
+              "change": "↓9%"
             },
             {
               "model": "GLM 5.3 Flash",
-              "score": "6.54T tokens",
-              "change": "↓35%"
+              "score": "6.52T tokens",
+              "change": "↓29%"
             },
             {
               "model": "Muse Ember 1.1",
-              "score": "6.48T tokens",
-              "change": "↑128%"
-            },
-            {
-              "model": "Claude Opus 5.5",
-              "score": "5.22T tokens",
-              "change": "↓43%"
+              "score": "6.51T tokens",
+              "change": "↑76%"
             },
             {
               "model": "Kimi K3.1 Pro",
-              "score": "5.16T tokens",
-              "change": "↑12%"
+              "score": "5.2T tokens",
+              "change": "↑8%"
             },
             {
-              "model": "Hy4 flash",
-              "score": "4.17T tokens",
-              "change": "↓35%"
+              "model": "Claude Opus 5.5",
+              "score": "4.98T tokens",
+              "change": "↓44%"
             },
             {
               "model": "Nemotron 3.5 Super VL (free)",
-              "score": "3.75T tokens",
-              "change": "↑15%"
+              "score": "3.56T tokens",
+              "change": "↓3%"
+            },
+            {
+              "model": "Hy4 flash",
+              "score": "3.48T tokens",
+              "change": "↓45%"
             },
             {
               "model": "Mistral 5 Flash",
-              "score": "3.22T tokens",
-              "change": "↑456%"
+              "score": "3.12T tokens",
+              "change": "↑217%"
             },
             {
               "model": "Claude Haiku 5.5",
-              "score": "2.87T tokens",
-              "change": "↓14%"
+              "score": "2.9T tokens",
+              "change": "↓12%"
             },
             {
               "model": "Gemini 4 Neon",
-              "score": "2.7T tokens",
+              "score": "2.73T tokens",
               "change": "↓18%"
             },
             {
               "model": "Jev 1.13",
-              "score": "2.63T tokens",
-              "change": "↓38%"
+              "score": "2.56T tokens",
+              "change": "↓40%"
             },
             {
               "model": "MiniMax M3.1 Flash",
-              "score": "2.5T tokens",
-              "change": "↓26%"
-            },
-            {
-              "model": "MiniMax M4",
-              "score": "2.42T tokens",
-              "change": "↑167%"
+              "score": "2.46T tokens",
+              "change": "↓23%"
             },
             {
               "model": "GLM 5.3",
               "score": "2.4T tokens",
-              "change": "↑1%"
+              "change": "↑3%"
             },
             {
-              "model": "Jev 1.14",
-              "score": "2.36T tokens",
-              "change": "↓29%"
+              "model": "MiniMax M4",
+              "score": "2.31T tokens",
+              "change": "↑80%"
+            },
+            {
+              "model": "Decider V1.3 (free)",
+              "score": "2.3T tokens",
+              "change": "↑161%"
             },
             {
               "model": "Qwen4 35B A3B",
-              "score": "2.15T tokens",
-              "change": "↓2%"
+              "score": "2.13T tokens",
+              "change": "↓6%"
             }
           ]
         },
